@@ -13,7 +13,7 @@ class SAP_AnagraficheArticoli(Base):
     ubicazione = Column(String)
     stato = Column(String)
     costruttore = Column(String)
-    # cod_business_partner_pref: OITM.U_SFT_FAMILY_LEV2
+    # cod_business_partner_pref: OITM.CardCode, fallback OITM.U_SFT_FAMILY_LEV2
     tipo_articolo = Column(String)
     auto_ingranaggi = Column(String)
     note_acquisti = Column(String)

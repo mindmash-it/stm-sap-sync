@@ -204,7 +204,10 @@ SELECT
     o.U_Dev_ArtBase,
     o.MinLevel,
     o.ReorderQty,
-    o.U_SFT_FAMILY_LEV2,
+    COALESCE(
+        NULLIF(LTRIM(RTRIM(o.CardCode)), ''),
+        NULLIF(LTRIM(RTRIM(o.U_SFT_FAMILY_LEV2)), '')
+    ) AS cod_business_partner_pref,
     o.QryGroup14,
     o.QryGroup15,
     o.QryGroup16,
@@ -226,7 +229,7 @@ MAPPING_ANAGRAFICHE_ARTICOLI = TableMapping(
         "U_FamigliaLEV3": "stato",
         "U_SFT_FAMILY_LEV1": "costruttore",
         "U_SFT_SUBCAT": "art_equivalente",
-        "U_SFT_FAMILY_LEV2": "cod_business_partner_pref",
+        "cod_business_partner_pref": "cod_business_partner_pref",
         "U_SFT_FAMILY_LEV3": "tipo_articolo",
         "U_SFT_PURCH_SPEC": "auto_ingranaggi",
         "U_Dev_ArtBase": "note_acquisti",  
