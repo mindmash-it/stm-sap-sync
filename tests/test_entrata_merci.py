@@ -17,6 +17,8 @@ class EntrataMerciMappingTestCase(unittest.TestCase):
         self.assertIn("DOCDATE", query)
         self.assertIn("CARDCODE", query)
         self.assertIn("DOCSTATUS", query)
+        self.assertIn("2025-04-01", query)
+        self.assertIn("DATEADD(YEAR, -2, CAST(GETDATE() AS DATE))", query)
 
     def test_header_mapping_transforms_row(self):
         row = MAPPING_ENTRATA_MERCI.transform_row({
@@ -51,6 +53,8 @@ class EntrataMerciLinesMappingTestCase(unittest.TestCase):
         self.assertIn("BASEENTRY", query)
         self.assertIn("BASELINE", query)
         self.assertIn("LINESTATUS", query)
+        self.assertIn("2025-04-01", query)
+        self.assertIn("DATEADD(YEAR, -2, CAST(GETDATE() AS DATE))", query)
 
     def test_lines_mapping_transforms_row(self):
         row = MAPPING_ENTRATA_MERCI_LINES.transform_row({

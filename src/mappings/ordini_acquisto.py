@@ -54,5 +54,7 @@ MAPPING_ORDINI_ACQUISTO = TableMapping(
     primary_key_sap=["DocEntry"],
     sync_strategy=SyncStrategy.UPSERT,
     sap_query=_ORDINI_ACQUISTO_QUERY,
+    # DocStatus può cambiare senza aggiornare UpdateDate/UpdateTS: serve full upsert ogni ciclo.
+    always_full_sync=True,
 )
 

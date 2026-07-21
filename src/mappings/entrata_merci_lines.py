@@ -1,13 +1,14 @@
 from sqlalchemy import text
 
 from ..models.entrata_merci_lines import SAP_EntrataMerciLine
+from .entrata_merci import _ENTRATA_MERCI_SINCE_EXPR
 from .base import SyncStrategy, TableMapping
 from ..utils.transformers import safe_float, safe_int, safe_string
 
 _valid_order_ids = None
 
 
-_ENTRATA_MERCI_LINES_QUERY = """
+_ENTRATA_MERCI_LINES_QUERY = f"""
 SELECT
     l.DocEntry,
     l.LineNum,
@@ -18,7 +19,7 @@ SELECT
     l.LineStatus
 FROM dbo.PDN1 l
 INNER JOIN dbo.OPDN h ON l.DocEntry = h.DocEntry
-WHERE h.DocDate >= DATEADD(year, -1, GETDATE())
+WHERE h.DocDate >= {_ENTRATA_MERCI_SINCE_EXPR}
 """.strip()
 
 

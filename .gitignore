@@ -185,3 +185,5 @@ reports/
 # SAP specific
 sap_exports/
 sap_temp/
+
+graphify-out/cache/*

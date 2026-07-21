@@ -3,14 +3,27 @@ from .base import SyncStrategy, TableMapping
 from ..utils.transformers import safe_datetime, safe_int, safe_string
 
 
-_ENTRATA_MERCI_QUERY = """
+_ENTRATA_MERCI_MIN_SYNC_DATE = '2025-04-01'
+_ENTRATA_MERCI_MAX_LOOKBACK_YEARS = 2
+
+# Dal 01.04.2025 in poi, ma non oltre 2 anni di storico rispetto a oggi.
+_ENTRATA_MERCI_SINCE_EXPR = (
+    "CASE "
+    f"WHEN CAST('{_ENTRATA_MERCI_MIN_SYNC_DATE}' AS DATE) "
+    f"> DATEADD(year, -{_ENTRATA_MERCI_MAX_LOOKBACK_YEARS}, CAST(GETDATE() AS DATE)) "
+    f"THEN CAST('{_ENTRATA_MERCI_MIN_SYNC_DATE}' AS DATE) "
+    f"ELSE DATEADD(year, -{_ENTRATA_MERCI_MAX_LOOKBACK_YEARS}, CAST(GETDATE() AS DATE)) "
+    "END"
+)
+
+_ENTRATA_MERCI_QUERY = f"""
 SELECT
     DocEntry,
     DocDate,
     CardCode,
     DocStatus
 FROM dbo.OPDN
-WHERE DocDate >= DATEADD(year, -1, GETDATE())
+WHERE DocDate >= {_ENTRATA_MERCI_SINCE_EXPR}
 """.strip()
 
 

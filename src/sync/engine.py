@@ -41,9 +41,12 @@ class SyncEngine:
             if mapping.requires_truncate():
                 last_sync = None
                 table_logger.info("Modalità TRUNCATE_INSERT: recupero tutti i dati")
-            elif force_full:
+            elif force_full or mapping.always_full_sync:
                 last_sync = None
-                table_logger.info("Modalità UPSERT: full resync forzato (primo avvio)")
+                if force_full:
+                    table_logger.info("Modalità UPSERT: full resync forzato (primo avvio)")
+                else:
+                    table_logger.info("Modalità UPSERT: full sync (always_full_sync)")
             else:
                 # Ottieni ultimo sync per modalità UPSERT
                 last_sync = self.sync_state_service.get_last_sync(pg_session, table_name)
@@ -161,6 +164,8 @@ class SyncEngine:
     
     def _build_sync_query(self, mapping, last_sync):
         """Costruisce la query di sincronizzazione"""
+        if mapping.always_full_sync:
+            last_sync = None
         if mapping.sap_query:
             # Usa la query custom (es. JOIN multi-tabella)
             query = mapping.sap_query

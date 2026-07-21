@@ -1,0 +1,347 @@
+{
+  "alembic/env.py": {
+    "mtime": 1753121966.2478225,
+    "ast_hash": "51994272e7ada5d9e2dfc41d31dbe090",
+    "semantic_hash": ""
+  },
+  "main.py": {
+    "mtime": 1782298960.8407311,
+    "ast_hash": "71b49ff9a84eac30d28a7aa47daa1d5c",
+    "semantic_hash": ""
+  },
+  "migrations/002_add_email_to_anagrafica_business_partner.sql": {
+    "mtime": 1779738832.1694844,
+    "ast_hash": "2e674ffba6eca9d7f5115a373b4708c5",
+    "semantic_hash": ""
+  },
+  "migrations/003_add_prezzo_to_catalogo_business_partner.sql": {
+    "mtime": 1781613084.8247128,
+    "ast_hash": "24dc8024b474cb7ee23bf7867e8b0c67",
+    "semantic_hash": ""
+  },
+  "migrations/004_create_entrata_merci.sql": {
+    "mtime": 1781614854.500929,
+    "ast_hash": "7188ed25fe6c8e4980a630584f4378cf",
+    "semantic_hash": ""
+  },
+  "migrations/005_entrata_merci_lines_fk.sql": {
+    "mtime": 1781614855.9075942,
+    "ast_hash": "2a64cd69ce5695ff61f9729723bfa168",
+    "semantic_hash": ""
+  },
+  "migrations/006_entrata_merci_status_and_order_fk.sql": {
+    "mtime": 1782193797.1415083,
+    "ast_hash": "7a4f9ede4d2becb298f6750a2d3d29c3",
+    "semantic_hash": ""
+  },
+  "migrations/007_entrata_merci_lines_order_line.sql": {
+    "mtime": 1782298586.7401667,
+    "ast_hash": "623d8c73d70c88cb1b196bb52081aa65",
+    "semantic_hash": ""
+  },
+  "run.sh": {
+    "mtime": 1753119693.1221044,
+    "ast_hash": "0967d0404db5445d1738434e72c77d59",
+    "semantic_hash": ""
+  },
+  "scripts/debug_art_equivalente.py": {
+    "mtime": 1781799846.7105174,
+    "ast_hash": "e7cd1e1e500512c0d0b8b41d701bce7a",
+    "semantic_hash": ""
+  },
+  "scripts/run_deposyta_enrichment.py": {
+    "mtime": 1780936725.8316648,
+    "ast_hash": "bc81cc212b4d086a500e8973739a3bd9",
+    "semantic_hash": ""
+  },
+  "scripts/test_external_db.py": {
+    "mtime": 1781800611.7777934,
+    "ast_hash": "99c79334bd89415418849ed855f87f37",
+    "semantic_hash": ""
+  },
+  "scripts/test_odbc_compare.py": {
+    "mtime": 1781800678.3223028,
+    "ast_hash": "e907cecae02ac83d3c1410d3ada5b69f",
+    "semantic_hash": ""
+  },
+  "scripts/test_odbc_diagnose.py": {
+    "mtime": 1784647995.8775313,
+    "ast_hash": "8dcfe338b971b3dd9adce6b5ee6c2e79",
+    "semantic_hash": ""
+  },
+  "scripts/test_odbc_driver18_legacy.py": {
+    "mtime": 1781864824.7546704,
+    "ast_hash": "0ed7a6b106d04f6193da8262e8774fa6",
+    "semantic_hash": ""
+  },
+  "scripts/test_odbc_encrypt.py": {
+    "mtime": 1781800660.7169008,
+    "ast_hash": "93cbae288ca2511228305c7c9a60acdd",
+    "semantic_hash": ""
+  },
+  "scripts/test_odbc_encrypt_variants.py": {
+    "mtime": 1784647995.8848772,
+    "ast_hash": "41e66c003b295e0f17262f637f8718d2",
+    "semantic_hash": ""
+  },
+  "scripts/test_odbc_legacy_driver.py": {
+    "mtime": 1784647995.8818707,
+    "ast_hash": "128aa78605b7f87bb05ba7417954d5d7",
+    "semantic_hash": ""
+  },
+  "scripts/test_tcp_source_ip.py": {
+    "mtime": 1784647995.8775313,
+    "ast_hash": "6476db72150c29ba5b78e94db9affee5",
+    "semantic_hash": ""
+  },
+  "scripts/verify_deposyta_pg.py": {
+    "mtime": 1780937057.0411158,
+    "ast_hash": "e88587fd7125e8dab0e30c3d7ba6cc8b",
+    "semantic_hash": ""
+  },
+  "src/__init__.py": {
+    "mtime": 1753349884.764792,
+    "ast_hash": "26bdf3b7d15b605bf3ebb8aa90ba34f1",
+    "semantic_hash": ""
+  },
+  "src/api/__init__.py": {
+    "mtime": 1777970111.1231723,
+    "ast_hash": "7dd78fc4442f20d68e8d5998bed0f0f5",
+    "semantic_hash": ""
+  },
+  "src/api/app.py": {
+    "mtime": 1781615081.031909,
+    "ast_hash": "3e61a64083250529cdee88987ceceee0",
+    "semantic_hash": ""
+  },
+  "src/config/__init__.py": {
+    "mtime": 1753349884.764792,
+    "ast_hash": "f483babee976a1f7b218c07e5ca92a7c",
+    "semantic_hash": ""
+  },
+  "src/config/database.py": {
+    "mtime": 1781866410.1963322,
+    "ast_hash": "0b99701aaa612b35ab829241b92f2c00",
+    "semantic_hash": ""
+  },
+  "src/config/settings.py": {
+    "mtime": 1753455862.0246186,
+    "ast_hash": "550a39b126d6efa7d44c1329e410a720",
+    "semantic_hash": ""
+  },
+  "src/mappings/__init__.py": {
+    "mtime": 1753440911.3498,
+    "ast_hash": "1093c0087db4928aeab6961989da672f",
+    "semantic_hash": ""
+  },
+  "src/mappings/anagrafica_articoli.py": {
+    "mtime": 1784024558.722411,
+    "ast_hash": "a8ba311cbd986460cdb3d6d5d4d54d7c",
+    "semantic_hash": ""
+  },
+  "src/mappings/anagrafiche_business_partner.py": {
+    "mtime": 1779739534.5941534,
+    "ast_hash": "1107e1d6fed3168b25b297c16e556ecf",
+    "semantic_hash": ""
+  },
+  "src/mappings/base.py": {
+    "mtime": 1784649055.7900453,
+    "ast_hash": "1fb4f0e301f4cc4a0618f928aa499055",
+    "semantic_hash": ""
+  },
+  "src/mappings/catalogo_business_partner.py": {
+    "mtime": 1784647995.8775313,
+    "ast_hash": "ca690deb281efefffe35e94fb8e06c45",
+    "semantic_hash": ""
+  },
+  "src/mappings/entrata_merci.py": {
+    "mtime": 1782193797.1415083,
+    "ast_hash": "501664e5ea3f9e28edd44d5c26b2a3ca",
+    "semantic_hash": ""
+  },
+  "src/mappings/entrata_merci_lines.py": {
+    "mtime": 1782298846.5821915,
+    "ast_hash": "74bb4b7ebdd0389b0e6a55eabf107665",
+    "semantic_hash": ""
+  },
+  "src/mappings/ordini_acquisto.py": {
+    "mtime": 1784649056.4918997,
+    "ast_hash": "08ce27d84302d84bd8cd104076422afd",
+    "semantic_hash": ""
+  },
+  "src/mappings/ordini_acquisto_lines.py": {
+    "mtime": 1779817491.5326164,
+    "ast_hash": "9f3088658cad162fb3440f4d04b582c7",
+    "semantic_hash": ""
+  },
+  "src/mappings/registry.py": {
+    "mtime": 1781614005.005656,
+    "ast_hash": "91bdede5ca9ab6db7c4da518113a65a4",
+    "semantic_hash": ""
+  },
+  "src/models/__init__.py": {
+    "mtime": 1781614003.430066,
+    "ast_hash": "5dc7a6721d755b59dfd5415d2c338fa7",
+    "semantic_hash": ""
+  },
+  "src/models/anagrafica_articoli.py": {
+    "mtime": 1784024559.0743308,
+    "ast_hash": "e15f25a9b0831852f104882dda019a72",
+    "semantic_hash": ""
+  },
+  "src/models/anagrafiche_business_partner.py": {
+    "mtime": 1779739534.5941534,
+    "ast_hash": "7788d240535da9adad8c2fa5b3cd4de0",
+    "semantic_hash": ""
+  },
+  "src/models/base.py": {
+    "mtime": 1753349884.764792,
+    "ast_hash": "7dcf1fbc4850b465566daca90de0deb4",
+    "semantic_hash": ""
+  },
+  "src/models/catalogo_business_partner.py": {
+    "mtime": 1781613086.3523488,
+    "ast_hash": "c505554bcde3bdb7d57b6d4726210113",
+    "semantic_hash": ""
+  },
+  "src/models/entrata_merci.py": {
+    "mtime": 1782193797.1415083,
+    "ast_hash": "d1052e5490bb8fc9ad3809f41f1601f8",
+    "semantic_hash": ""
+  },
+  "src/models/entrata_merci_lines.py": {
+    "mtime": 1782298584.1575549,
+    "ast_hash": "774c86453bd2a39eec173c3c7abde273",
+    "semantic_hash": ""
+  },
+  "src/models/ordini_acquisto.py": {
+    "mtime": 1779369309.4829037,
+    "ast_hash": "2d56d88308ce74fe897c1e5fadb47eb0",
+    "semantic_hash": ""
+  },
+  "src/models/ordini_acquisto_lines.py": {
+    "mtime": 1779369308.039984,
+    "ast_hash": "3ef160debe7110c7fc78fe08d8bc193e",
+    "semantic_hash": ""
+  },
+  "src/models/sync_state.py": {
+    "mtime": 1777395054.870197,
+    "ast_hash": "b8e0d71bfc36d107ac720b4e81b17015",
+    "semantic_hash": ""
+  },
+  "src/sync/__init__.py": {
+    "mtime": 1753349884.764792,
+    "ast_hash": "ed333da5812a34ad12f67af35afb6e1e",
+    "semantic_hash": ""
+  },
+  "src/sync/deposyta_enrichment.py": {
+    "mtime": 1782197549.8953185,
+    "ast_hash": "3ae37ba196cf9ed52743575e40e6cc3a",
+    "semantic_hash": ""
+  },
+  "src/sync/engine.py": {
+    "mtime": 1784649056.1258037,
+    "ast_hash": "0e3755d9a54e577ffacc22d633ef113b",
+    "semantic_hash": ""
+  },
+  "src/sync/magazzino_bootstrap.py": {
+    "mtime": 1781612549.5985346,
+    "ast_hash": "4033a8d5d338d0867a55915be4956a1c",
+    "semantic_hash": ""
+  },
+  "src/sync/modula_enrichment.py": {
+    "mtime": 1781612558.1375678,
+    "ast_hash": "19ca8e8df2b2c3edec8a7f9bf10173b5",
+    "semantic_hash": ""
+  },
+  "src/sync/reconciler.py": {
+    "mtime": 1779369305.4424038,
+    "ast_hash": "6d8c3dddeed473b89797869cd535b50f",
+    "semantic_hash": ""
+  },
+  "src/sync/services.py": {
+    "mtime": 1753349884.764792,
+    "ast_hash": "707fab989699a0f67202ec1e49b45fe8",
+    "semantic_hash": ""
+  },
+  "src/utils/__init__.py": {
+    "mtime": 1753349884.764792,
+    "ast_hash": "c65c81f699696523d8f525b02c39077e",
+    "semantic_hash": ""
+  },
+  "src/utils/debug_session_log.py": {
+    "mtime": 1781799657.0499084,
+    "ast_hash": "2ad2b1c7d5421cd709dc8919a61c0708",
+    "semantic_hash": ""
+  },
+  "src/utils/logger.py": {
+    "mtime": 1753351941.2534537,
+    "ast_hash": "07607669cc162fea2e31ac12ae4b118b",
+    "semantic_hash": ""
+  },
+  "src/utils/transformers.py": {
+    "mtime": 1777986409.40993,
+    "ast_hash": "1c5257a341d2e09c16db3935738a7307",
+    "semantic_hash": ""
+  },
+  "tests/__init__.py": {
+    "mtime": 1753350083.9377217,
+    "ast_hash": "db2da65e49f97508e152e4b6cf418c5b",
+    "semantic_hash": ""
+  },
+  "tests/test_catalogo_business_partner.py": {
+    "mtime": 1781679919.934967,
+    "ast_hash": "90e0206973600f84203edb1e656e5159",
+    "semantic_hash": ""
+  },
+  "tests/test_database_url.py": {
+    "mtime": 1784647995.8818707,
+    "ast_hash": "e639de8e236716d26dc0fa1b193c5a26",
+    "semantic_hash": ""
+  },
+  "tests/test_deposyta_enrichment.py": {
+    "mtime": 1782197555.1199722,
+    "ast_hash": "1cec9b364c29bd7b81e8d1cfe1ebbddf",
+    "semantic_hash": ""
+  },
+  "tests/test_entrata_merci.py": {
+    "mtime": 1782298854.484847,
+    "ast_hash": "7bfb4002a38e1bf893ba8442ef586076",
+    "semantic_hash": ""
+  },
+  "tests/test_magazzino_bootstrap.py": {
+    "mtime": 1781612560.0143197,
+    "ast_hash": "1f4537ccf6c55ba1a39b4ae3f5a098ea",
+    "semantic_hash": ""
+  },
+  "tests/test_modula_enrichment.py": {
+    "mtime": 1784647995.8775313,
+    "ast_hash": "a1752bc5b8e9de6a0fe8a160d21a08ef",
+    "semantic_hash": ""
+  },
+  "tests/test_ordini_acquisto.py": {
+    "mtime": 1784649057.9532952,
+    "ast_hash": "1db90a33ecb10b85eca91f154bb69bd9",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1781614007.000029,
+    "ast_hash": "0397dddbe986f77372b8ac908a9d3d94",
+    "semantic_hash": ""
+  },
+  "docker-compose.yml": {
+    "mtime": 1753119692.740483,
+    "ast_hash": "7456a66d1b7f1f1f7d53f57e22b8a23e",
+    "semantic_hash": ""
+  },
+  "requirements.txt": {
+    "mtime": 1778597161.5071368,
+    "ast_hash": "5d64fcf0feba2d73f85ebcf08d527e6a",
+    "semantic_hash": ""
+  },
+  "todo.md": {
+    "mtime": 1777398034.4851937,
+    "ast_hash": "5c28f8e426e120cf46ffe38ca2de4c03",
+    "semantic_hash": ""
+  }
+}
