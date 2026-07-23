@@ -25,7 +25,9 @@ def _load_sap_item_codes(sap_session) -> Set[str]:
     """Carica tutti gli ItemCode SAP validi (una query per sync)."""
     global _sap_item_codes
     if _sap_item_codes is None:
-        rows = sap_session.execute(text("SELECT ItemCode FROM dbo.OITM")).fetchall()
+        rows = sap_session.execute(
+            text("SELECT ItemCode FROM dbo.OITM WHERE validFor = 'Y'")
+        ).fetchall()
         _sap_item_codes = {str(row[0]).strip() for row in rows if row[0]}
         logger.info(f"Caricati {len(_sap_item_codes)} ItemCode SAP per validazione art_equivalente")
     return _sap_item_codes
@@ -120,8 +122,74 @@ def _post_transform_articoli(row: Dict[str, Any]) -> Dict[str, Any]:
     return row
 
 
+def _cleanup_obsolete_articoli(pg_session, valid_codes: Set[str]) -> int:
+    """
+    Rimuove da PostgreSQL gli articoli non più validi in SAP (validFor != 'Y')
+    e i dati collegati (associazioni macchina, magazzino).
+    """
+    if not valid_codes:
+        logger.warning("Nessun ItemCode valido da SAP: skip cleanup articoli obsoleti")
+        return 0
+
+    obsolete_rows = pg_session.execute(
+        text(
+            """
+            SELECT id
+            FROM sap.anagrafica_articoli
+            WHERE NOT (id = ANY(:valid_ids))
+            """
+        ),
+        {"valid_ids": list(valid_codes)},
+    ).fetchall()
+    obsolete_ids = [str(row[0]) for row in obsolete_rows if row[0]]
+    if not obsolete_ids:
+        return 0
+
+    pg_session.execute(
+        text(
+            """
+            DELETE FROM sap.assoc_articoli_macchina
+            WHERE id_articolo = ANY(:obsolete_ids)
+            """
+        ),
+        {"obsolete_ids": obsolete_ids},
+    )
+    pg_session.execute(
+        text(
+            """
+            DELETE FROM magazzino
+            WHERE articolo = ANY(:obsolete_ids)
+            """
+        ),
+        {"obsolete_ids": obsolete_ids},
+    )
+    result = pg_session.execute(
+        text(
+            """
+            DELETE FROM sap.anagrafica_articoli
+            WHERE id = ANY(:obsolete_ids)
+            """
+        ),
+        {"obsolete_ids": obsolete_ids},
+    )
+    deleted = result.rowcount or 0
+    pg_session.flush()
+    logger.info("Cleanup articoli obsoleti: rimossi %s articoli non validi in SAP", deleted)
+    return deleted
+
+
 def _post_sync_articoli(pg_session, rows):
     """Callback post-sync: associazioni macchina + bootstrap magazzino + stock DEPOSYTA e MODULA."""
+    from ..config.database import DatabaseConfig
+
+    db_config = DatabaseConfig()
+    sap_session = db_config.get_sap_session()
+    try:
+        valid_codes = _load_sap_item_codes(sap_session)
+        _cleanup_obsolete_articoli(pg_session, valid_codes)
+    finally:
+        sap_session.close()
+
     # #region agent log
     from ..utils.debug_session_log import debug_log
     pg_stats = pg_session.execute(
@@ -147,13 +215,11 @@ def _post_sync_articoli(pg_session, rows):
     )
     # #endregion
     _sync_assoc_articoli_macchina(pg_session, rows)
-    from ..config.database import DatabaseConfig
     from ..sync.magazzino_bootstrap import bootstrap_magazzino_from_sap
     from ..sync.deposyta_enrichment import enrich_deposita_stock
     from ..sync.modula_enrichment import enrich_modula_stock
 
     bootstrap_magazzino_from_sap(pg_session)
-    db_config = DatabaseConfig()
     enrich_deposita_stock(pg_session, db_config)
     enrich_modula_stock(pg_session, db_config)
 
@@ -214,6 +280,7 @@ SELECT
     o.UpdateDate,
     o.UpdateTS
 FROM dbo.OITM o
+WHERE o.validFor = 'Y'
 """.strip()
 
 # Mapping per la tabella OITM + OSCN -> SAP_AnagraficheArticoli
