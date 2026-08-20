@@ -22,6 +22,8 @@ from src.utils.logger import setup_application_logger, setup_error_logger, log_p
 from src.api.app import run_api_server, _sync_status, _sync_lock
 from datetime import datetime, timezone
 
+from src.utils.timezone_utils import local_now
+
 # Flag per shutdown graceful
 _shutdown_event = threading.Event()
 
@@ -251,7 +253,7 @@ def _trigger_scheduled_notifications(logger, now: 'datetime') -> None:
         logger.warning(f"_trigger_scheduled_notifications: impossibile leggere settings: {e}")
         return
 
-    current_hour = now.hour
+    current_hour = local_now(now).hour
 
     # RFQ Digest
     if str(cfg_map.get('rfq_digest_enabled', 'false')).lower() == 'true':
