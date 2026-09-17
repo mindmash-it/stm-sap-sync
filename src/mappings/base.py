@@ -20,7 +20,8 @@ class TableMapping:
                  post_sync_callback: Optional[Callable] = None,
                  pre_sync_callback: Optional[Callable] = None,
                  pre_process_callback: Optional[Callable] = None,
-                 always_full_sync: bool = False):
+                 always_full_sync: bool = False,
+                 conflict_set_overrides: Optional[Dict[str, Callable]] = None):
         self.sap_table = sap_table
         self.pg_model = pg_model
         self.column_mappings = column_mappings  # sap_column -> pg_column
@@ -40,6 +41,8 @@ class TableMapping:
         self.pre_process_callback = pre_process_callback
         # Se True, ignora il delta su UpdateDate/UpdateTS e rilegge sempre tutti i record.
         self.always_full_sync = always_full_sync
+        # Espressioni ON CONFLICT per colonna: callable(stmt, table) -> SQLAlchemy clause.
+        self.conflict_set_overrides = conflict_set_overrides or {}
         # Normalizza primary_key_sap come lista
         if isinstance(primary_key_sap, str):
             self.primary_key_sap = [primary_key_sap]

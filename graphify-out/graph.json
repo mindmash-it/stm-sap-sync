@@ -67,7 +67,7 @@
       "label": "_get_sync_interval()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L46",
+      "source_location": "L48",
       "_origin": "ast",
       "id": "main_get_sync_interval",
       "community": 3,
@@ -77,7 +77,7 @@
       "label": "_cleanup_orphan_order_headers()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L65",
+      "source_location": "L67",
       "_origin": "ast",
       "id": "main_cleanup_orphan_order_headers",
       "community": 3,
@@ -87,7 +87,7 @@
       "label": "_cleanup_orphan_entrata_merci_lines()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L94",
+      "source_location": "L96",
       "_origin": "ast",
       "id": "main_cleanup_orphan_entrata_merci_lines",
       "community": 3,
@@ -97,7 +97,7 @@
       "label": "sync_single_table()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L116",
+      "source_location": "L118",
       "_origin": "ast",
       "id": "main_sync_single_table",
       "community": 3,
@@ -107,7 +107,7 @@
       "label": "run_full_sync()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L135",
+      "source_location": "L137",
       "_origin": "ast",
       "id": "main_run_full_sync",
       "community": 3,
@@ -117,7 +117,7 @@
       "label": "_get_scheduler_base_url()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L213",
+      "source_location": "L215",
       "_origin": "ast",
       "id": "main_get_scheduler_base_url",
       "community": 3,
@@ -127,7 +127,7 @@
       "label": "_scheduler_auth_headers()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L218",
+      "source_location": "L220",
       "_origin": "ast",
       "id": "main_scheduler_auth_headers",
       "community": 3,
@@ -137,7 +137,7 @@
       "label": "_trigger_scheduled_notifications()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L226",
+      "source_location": "L228",
       "_origin": "ast",
       "id": "main_trigger_scheduled_notifications",
       "community": 3,
@@ -147,7 +147,7 @@
       "label": "scheduler_loop()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L321",
+      "source_location": "L323",
       "_origin": "ast",
       "id": "main_scheduler_loop",
       "community": 3,
@@ -157,10 +157,10 @@
       "label": "main()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L391",
+      "source_location": "L393",
       "_origin": "ast",
       "id": "main_main",
-      "community": 8,
+      "community": 3,
       "norm_label": "main()"
     },
     {
@@ -177,9 +177,9 @@
       "label": "Legge l'intervallo di sincronizzazione da PostgreSQL settings. Fallback al defau",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L47",
+      "source_location": "L49",
       "_origin": "ast",
-      "id": "main_rationale_47",
+      "id": "main_rationale_49",
       "community": 3,
       "norm_label": "legge l'intervallo di sincronizzazione da postgresql settings. fallback al defau"
     },
@@ -187,9 +187,9 @@
       "label": "Rimuove testate ordine senza righe valide importate.     Eseguita sequenzialmen",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L66",
+      "source_location": "L68",
       "_origin": "ast",
-      "id": "main_rationale_66",
+      "id": "main_rationale_68",
       "community": 3,
       "norm_label": "rimuove testate ordine senza righe valide importate.     eseguita sequenzialmen"
     },
@@ -197,9 +197,9 @@
       "label": "Rimuove righe entrata merci senza testata (non dovrebbero esistere con FK attiva",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L95",
+      "source_location": "L97",
       "_origin": "ast",
-      "id": "main_rationale_95",
+      "id": "main_rationale_97",
       "community": 3,
       "norm_label": "rimuove righe entrata merci senza testata (non dovrebbero esistere con fk attiva"
     },
@@ -207,9 +207,9 @@
       "label": "Sincronizza una singola tabella \u2014 funzione per threading.",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L117",
+      "source_location": "L119",
       "_origin": "ast",
-      "id": "main_rationale_117",
+      "id": "main_rationale_119",
       "community": 3,
       "norm_label": "sincronizza una singola tabella \u2014 funzione per threading."
     },
@@ -217,9 +217,9 @@
       "label": "Esegue la sincronizzazione completa in parallelo.     Aggiorna _sync_status dur",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L136",
+      "source_location": "L138",
       "_origin": "ast",
-      "id": "main_rationale_136",
+      "id": "main_rationale_138",
       "community": 3,
       "norm_label": "esegue la sincronizzazione completa in parallelo.     aggiorna _sync_status dur"
     },
@@ -227,9 +227,9 @@
       "label": "Base URL for STM_Scheduler REST API.",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L214",
+      "source_location": "L216",
       "_origin": "ast",
-      "id": "main_rationale_214",
+      "id": "main_rationale_216",
       "community": 3,
       "norm_label": "base url for stm_scheduler rest api."
     },
@@ -237,9 +237,9 @@
       "label": "Auth headers for machine-to-machine calls to STM_Scheduler.",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L219",
+      "source_location": "L221",
       "_origin": "ast",
-      "id": "main_rationale_219",
+      "id": "main_rationale_221",
       "community": 3,
       "norm_label": "auth headers for machine-to-machine calls to stm_scheduler."
     },
@@ -247,9 +247,9 @@
       "label": "Check if rfq_digest, understock_report or intervention_reminders should fire for",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L227",
+      "source_location": "L229",
       "_origin": "ast",
-      "id": "main_rationale_227",
+      "id": "main_rationale_229",
       "community": 3,
       "norm_label": "check if rfq_digest, understock_report or intervention_reminders should fire for"
     },
@@ -257,9 +257,9 @@
       "label": "Loop principale dello scheduler.     Legge l'intervallo dal DB, esegue la sync,",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L322",
+      "source_location": "L324",
       "_origin": "ast",
-      "id": "main_rationale_322",
+      "id": "main_rationale_324",
       "community": 3,
       "norm_label": "loop principale dello scheduler.     legge l'intervallo dal db, esegue la sync,"
     },
@@ -328,7 +328,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "scripts_run_deposyta_enrichment",
-      "community": 11,
+      "community": 5,
       "norm_label": "run_deposyta_enrichment.py"
     },
     {
@@ -338,7 +338,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "scripts_run_deposyta_enrichment_rationale_1",
-      "community": 11,
+      "community": 5,
       "norm_label": "esegue arricchimento deposyta e mostra statistiche."
     },
     {
@@ -348,7 +348,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "scripts_test_external_db",
-      "community": 30,
+      "community": 3,
       "norm_label": "test_external_db.py"
     },
     {
@@ -358,7 +358,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "scripts_test_external_db_probe",
-      "community": 30,
+      "community": 3,
       "norm_label": "_probe()"
     },
     {
@@ -368,7 +368,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "scripts_test_external_db_main",
-      "community": 30,
+      "community": 3,
       "norm_label": "main()"
     },
     {
@@ -378,7 +378,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "scripts_test_external_db_rationale_1",
-      "community": 30,
+      "community": 3,
       "norm_label": "test rapido connessioni deposyta e modula."
     },
     {
@@ -588,7 +588,7 @@
       "source_location": "L202",
       "_origin": "ast",
       "id": "api_app_run_sync_background",
-      "community": 12,
+      "community": 4,
       "norm_label": "_run_sync_background()"
     },
     {
@@ -678,7 +678,7 @@
       "source_location": "L203",
       "_origin": "ast",
       "id": "api_app_rationale_203",
-      "community": 12,
+      "community": 4,
       "norm_label": "execute a full sync in a background thread, loading fresh credentials from db."
     },
     {
@@ -728,7 +728,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "config_init",
-      "community": 13,
+      "community": 1,
       "norm_label": "__init__.py"
     },
     {
@@ -858,7 +858,7 @@
       "source_location": "L265",
       "_origin": "ast",
       "id": "config_database_databaseconfig_get_pg_session",
-      "community": 34,
+      "community": 3,
       "norm_label": ".get_pg_session()"
     },
     {
@@ -868,7 +868,7 @@
       "source_location": "L269",
       "_origin": "ast",
       "id": "config_database_databaseconfig_get_sap_session",
-      "community": 35,
+      "community": 3,
       "norm_label": ".get_sap_session()"
     },
     {
@@ -878,7 +878,7 @@
       "source_location": "L273",
       "_origin": "ast",
       "id": "config_database_databaseconfig_get_deposyta_session",
-      "community": 32,
+      "community": 3,
       "norm_label": ".get_deposyta_session()"
     },
     {
@@ -888,7 +888,7 @@
       "source_location": "L282",
       "_origin": "ast",
       "id": "config_database_databaseconfig_get_modula_session",
-      "community": 33,
+      "community": 3,
       "norm_label": ".get_modula_session()"
     },
     {
@@ -968,7 +968,7 @@
       "source_location": "L266",
       "_origin": "ast",
       "id": "config_database_rationale_266",
-      "community": 34,
+      "community": 3,
       "norm_label": "ottieni una nuova sessione postgresql"
     },
     {
@@ -978,7 +978,7 @@
       "source_location": "L270",
       "_origin": "ast",
       "id": "config_database_rationale_270",
-      "community": 35,
+      "community": 3,
       "norm_label": "ottieni una nuova sessione sap"
     },
     {
@@ -988,7 +988,7 @@
       "source_location": "L274",
       "_origin": "ast",
       "id": "config_database_rationale_274",
-      "community": 32,
+      "community": 3,
       "norm_label": "ottieni una nuova sessione deposyta (sql server dbdata)."
     },
     {
@@ -998,7 +998,7 @@
       "source_location": "L283",
       "_origin": "ast",
       "id": "config_database_rationale_283",
-      "community": 33,
+      "community": 3,
       "norm_label": "ottieni una nuova sessione modula (sql server systoredb)."
     },
     {
@@ -1008,7 +1008,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "config_settings",
-      "community": 13,
+      "community": 1,
       "norm_label": "settings.py"
     },
     {
@@ -1018,7 +1018,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "config_settings_settings",
-      "community": 13,
+      "community": 1,
       "norm_label": "settings"
     },
     {
@@ -1028,7 +1028,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "config_settings_settings_get_batch_size",
-      "community": 13,
+      "community": 1,
       "norm_label": ".get_batch_size()"
     },
     {
@@ -1038,7 +1038,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "config_settings_settings_get_max_retries",
-      "community": 13,
+      "community": 1,
       "norm_label": ".get_max_retries()"
     },
     {
@@ -1048,7 +1048,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "config_settings_settings_ensure_log_directory",
-      "community": 13,
+      "community": 3,
       "norm_label": ".ensure_log_directory()"
     },
     {
@@ -1058,7 +1058,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "path",
-      "community": 13,
+      "community": 3,
       "norm_label": "path"
     },
     {
@@ -1068,7 +1068,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "config_settings_rationale_6",
-      "community": 13,
+      "community": 1,
       "norm_label": "configurazioni generali dell'applicazione"
     },
     {
@@ -1078,7 +1078,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "config_settings_rationale_26",
-      "community": 13,
+      "community": 1,
       "norm_label": "ottieni dimensione batch da env o default"
     },
     {
@@ -1088,7 +1088,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "config_settings_rationale_31",
-      "community": 13,
+      "community": 1,
       "norm_label": "ottieni numero massimo retry da env o default"
     },
     {
@@ -1098,7 +1098,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "config_settings_rationale_36",
-      "community": 13,
+      "community": 3,
       "norm_label": "assicura che la directory dei log esista"
     },
     {
@@ -1118,14 +1118,34 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "mappings_anagrafica_articoli",
-      "community": 0,
+      "community": 6,
       "norm_label": "anagrafica_articoli.py"
+    },
+    {
+      "label": "should_preserve_scorta_minima()",
+      "file_type": "code",
+      "source_file": "src/mappings/anagrafica_articoli.py",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "mappings_anagrafica_articoli_should_preserve_scorta_minima",
+      "community": 12,
+      "norm_label": "should_preserve_scorta_minima()"
+    },
+    {
+      "label": "scorta_minima_on_conflict()",
+      "file_type": "code",
+      "source_file": "src/mappings/anagrafica_articoli.py",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "mappings_anagrafica_articoli_scorta_minima_on_conflict",
+      "community": 8,
+      "norm_label": "scorta_minima_on_conflict()"
     },
     {
       "label": "_reset_sap_item_codes_cache()",
       "file_type": "code",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L19",
+      "source_location": "L37",
       "_origin": "ast",
       "id": "mappings_anagrafica_articoli_reset_sap_item_codes_cache",
       "community": 6,
@@ -1135,7 +1155,7 @@
       "label": "_load_sap_item_codes()",
       "file_type": "code",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L24",
+      "source_location": "L42",
       "_origin": "ast",
       "id": "mappings_anagrafica_articoli_load_sap_item_codes",
       "community": 6,
@@ -1145,7 +1165,7 @@
       "label": "_pre_sync_articoli()",
       "file_type": "code",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L36",
+      "source_location": "L54",
       "_origin": "ast",
       "id": "mappings_anagrafica_articoli_pre_sync_articoli",
       "community": 6,
@@ -1155,10 +1175,10 @@
       "label": "_sanitize_art_equivalente()",
       "file_type": "code",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L57",
+      "source_location": "L75",
       "_origin": "ast",
       "id": "mappings_anagrafica_articoli_sanitize_art_equivalente",
-      "community": 0,
+      "community": 6,
       "norm_label": "_sanitize_art_equivalente()"
     },
     {
@@ -1175,17 +1195,17 @@
       "label": "_post_transform_articoli()",
       "file_type": "code",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L90",
+      "source_location": "L108",
       "_origin": "ast",
       "id": "mappings_anagrafica_articoli_post_transform_articoli",
-      "community": 0,
+      "community": 6,
       "norm_label": "_post_transform_articoli()"
     },
     {
       "label": "_cleanup_obsolete_articoli()",
       "file_type": "code",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L125",
+      "source_location": "L143",
       "_origin": "ast",
       "id": "mappings_anagrafica_articoli_cleanup_obsolete_articoli",
       "community": 6,
@@ -1195,7 +1215,7 @@
       "label": "_post_sync_articoli()",
       "file_type": "code",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L181",
+      "source_location": "L199",
       "_origin": "ast",
       "id": "mappings_anagrafica_articoli_post_sync_articoli",
       "community": 6,
@@ -1205,19 +1225,39 @@
       "label": "_sync_assoc_articoli_macchina()",
       "file_type": "code",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L227",
+      "source_location": "L245",
       "_origin": "ast",
       "id": "mappings_anagrafica_articoli_sync_assoc_articoli_macchina",
       "community": 6,
       "norm_label": "_sync_assoc_articoli_macchina()"
     },
     {
+      "label": "True when SAP MinLevel must not overwrite enrichment-owned scorta_minima.",
+      "file_type": "rationale",
+      "source_file": "src/mappings/anagrafica_articoli.py",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "mappings_anagrafica_articoli_rationale_14",
+      "community": 12,
+      "norm_label": "true when sap minlevel must not overwrite enrichment-owned scorta_minima."
+    },
+    {
+      "label": "Keep existing scorta_minima for incoming Gescor rows; take SAP MinLevel otherwis",
+      "file_type": "rationale",
+      "source_file": "src/mappings/anagrafica_articoli.py",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "mappings_anagrafica_articoli_rationale_19",
+      "community": 8,
+      "norm_label": "keep existing scorta_minima for incoming gescor rows; take sap minlevel otherwis"
+    },
+    {
       "label": "Carica tutti gli ItemCode SAP validi (una query per sync).",
       "file_type": "rationale",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L25",
+      "source_location": "L43",
       "_origin": "ast",
-      "id": "mappings_anagrafica_articoli_rationale_25",
+      "id": "mappings_anagrafica_articoli_rationale_43",
       "community": 6,
       "norm_label": "carica tutti gli itemcode sap validi (una query per sync)."
     },
@@ -1225,29 +1265,29 @@
       "label": "art_equivalente ha FK verso sap.anagrafica_articoli.id.     Se U_SFT_SUBCAT non",
       "file_type": "rationale",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L58",
+      "source_location": "L76",
       "_origin": "ast",
-      "id": "mappings_anagrafica_articoli_rationale_58",
-      "community": 0,
+      "id": "mappings_anagrafica_articoli_rationale_76",
+      "community": 6,
       "norm_label": "art_equivalente ha fk verso sap.anagrafica_articoli.id.     se u_sft_subcat non"
     },
     {
       "label": "Deriva priorita da U_Aggiuntiva (campo critico): null -> ORDINARIO, PRIORITA% ->",
       "file_type": "rationale",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L91",
+      "source_location": "L109",
       "_origin": "ast",
-      "id": "mappings_anagrafica_articoli_rationale_91",
-      "community": 0,
+      "id": "mappings_anagrafica_articoli_rationale_109",
+      "community": 6,
       "norm_label": "deriva priorita da u_aggiuntiva (campo critico): null -> ordinario, priorita% ->"
     },
     {
       "label": "Rimuove da PostgreSQL gli articoli non pi\u00f9 validi in SAP (validFor != 'Y')",
       "file_type": "rationale",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L126",
+      "source_location": "L144",
       "_origin": "ast",
-      "id": "mappings_anagrafica_articoli_rationale_126",
+      "id": "mappings_anagrafica_articoli_rationale_144",
       "community": 6,
       "norm_label": "rimuove da postgresql gli articoli non piu validi in sap (validfor != 'y')"
     },
@@ -1255,9 +1295,9 @@
       "label": "Callback post-sync: associazioni macchina + bootstrap magazzino + stock DEPOSYTA",
       "file_type": "rationale",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L182",
+      "source_location": "L200",
       "_origin": "ast",
-      "id": "mappings_anagrafica_articoli_rationale_182",
+      "id": "mappings_anagrafica_articoli_rationale_200",
       "community": 6,
       "norm_label": "callback post-sync: associazioni macchina + bootstrap magazzino + stock deposyta"
     },
@@ -1265,9 +1305,9 @@
       "label": "Per ogni articolo nei raw SAP rows, aggiorna sap.assoc_articoli_macchina     sp",
       "file_type": "rationale",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L228",
+      "source_location": "L246",
       "_origin": "ast",
-      "id": "mappings_anagrafica_articoli_rationale_228",
+      "id": "mappings_anagrafica_articoli_rationale_246",
       "community": 6,
       "norm_label": "per ogni articolo nei raw sap rows, aggiorna sap.assoc_articoli_macchina     sp"
     },
@@ -1335,7 +1375,7 @@
       "label": ".get_primary_key_columns()",
       "file_type": "code",
       "source_file": "src/mappings/base.py",
-      "source_location": "L49",
+      "source_location": "L52",
       "_origin": "ast",
       "id": "mappings_base_tablemapping_get_primary_key_columns",
       "community": 0,
@@ -1345,7 +1385,7 @@
       "label": ".get_pg_primary_key_columns()",
       "file_type": "code",
       "source_file": "src/mappings/base.py",
-      "source_location": "L53",
+      "source_location": "L56",
       "_origin": "ast",
       "id": "mappings_base_tablemapping_get_pg_primary_key_columns",
       "community": 0,
@@ -1355,7 +1395,7 @@
       "label": ".requires_truncate()",
       "file_type": "code",
       "source_file": "src/mappings/base.py",
-      "source_location": "L57",
+      "source_location": "L60",
       "_origin": "ast",
       "id": "mappings_base_tablemapping_requires_truncate",
       "community": 0,
@@ -1365,7 +1405,7 @@
       "label": ".transform_row()",
       "file_type": "code",
       "source_file": "src/mappings/base.py",
-      "source_location": "L61",
+      "source_location": "L64",
       "_origin": "ast",
       "id": "mappings_base_tablemapping_transform_row",
       "community": 0,
@@ -1395,9 +1435,9 @@
       "label": "Restituisce le colonne della chiave primaria SAP",
       "file_type": "rationale",
       "source_file": "src/mappings/base.py",
-      "source_location": "L50",
+      "source_location": "L53",
       "_origin": "ast",
-      "id": "mappings_base_rationale_50",
+      "id": "mappings_base_rationale_53",
       "community": 0,
       "norm_label": "restituisce le colonne della chiave primaria sap"
     },
@@ -1405,9 +1445,9 @@
       "label": "Restituisce le colonne della chiave primaria PostgreSQL mappate",
       "file_type": "rationale",
       "source_file": "src/mappings/base.py",
-      "source_location": "L54",
+      "source_location": "L57",
       "_origin": "ast",
-      "id": "mappings_base_rationale_54",
+      "id": "mappings_base_rationale_57",
       "community": 0,
       "norm_label": "restituisce le colonne della chiave primaria postgresql mappate"
     },
@@ -1415,9 +1455,9 @@
       "label": "Verifica se questa tabella richiede il truncate prima dell'inserimento",
       "file_type": "rationale",
       "source_file": "src/mappings/base.py",
-      "source_location": "L58",
+      "source_location": "L61",
       "_origin": "ast",
-      "id": "mappings_base_rationale_58",
+      "id": "mappings_base_rationale_61",
       "community": 0,
       "norm_label": "verifica se questa tabella richiede il truncate prima dell'inserimento"
     },
@@ -1425,9 +1465,9 @@
       "label": "Trasforma una riga SAP in formato PostgreSQL",
       "file_type": "rationale",
       "source_file": "src/mappings/base.py",
-      "source_location": "L62",
+      "source_location": "L65",
       "_origin": "ast",
-      "id": "mappings_base_rationale_62",
+      "id": "mappings_base_rationale_65",
       "community": 0,
       "norm_label": "trasforma una riga sap in formato postgresql"
     },
@@ -1998,7 +2038,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "sync_init",
-      "community": 7,
+      "community": 1,
       "norm_label": "__init__.py"
     },
     {
@@ -2008,7 +2048,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "sync_deposyta_enrichment",
-      "community": 11,
+      "community": 0,
       "norm_label": "deposyta_enrichment.py"
     },
     {
@@ -2038,7 +2078,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "sync_deposyta_enrichment_enrich_deposita_stock",
-      "community": 11,
+      "community": 6,
       "norm_label": "enrich_deposita_stock()"
     },
     {
@@ -2058,7 +2098,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "sync_deposyta_enrichment_rationale_1",
-      "community": 11,
+      "community": 0,
       "norm_label": "arricchisce articoli deposita con giacenze e scorta minima da deposyta (dbdata)."
     },
     {
@@ -2088,7 +2128,7 @@
       "source_location": "L60",
       "_origin": "ast",
       "id": "sync_deposyta_enrichment_rationale_60",
-      "community": 11,
+      "community": 6,
       "norm_label": "aggiorna scorta_minima e magazzino per gli articoli con categoria deposita     l"
     },
     {
@@ -2098,34 +2138,44 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "sync_engine",
-      "community": 8,
+      "community": 1,
       "norm_label": "engine.py"
+    },
+    {
+      "label": "build_conflict_update_set()",
+      "file_type": "code",
+      "source_file": "src/sync/engine.py",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "sync_engine_build_conflict_update_set",
+      "community": 8,
+      "norm_label": "build_conflict_update_set()"
     },
     {
       "label": "SyncEngine",
       "file_type": "code",
       "source_file": "src/sync/engine.py",
-      "source_location": "L11",
+      "source_location": "L26",
       "_origin": "ast",
       "id": "sync_engine_syncengine",
-      "community": 12,
+      "community": 1,
       "norm_label": "syncengine"
     },
     {
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "src/sync/engine.py",
-      "source_location": "L14",
+      "source_location": "L29",
       "_origin": "ast",
       "id": "sync_engine_syncengine_init",
-      "community": 8,
+      "community": 1,
       "norm_label": ".__init__()"
     },
     {
       "label": ".sync_table()",
       "file_type": "code",
       "source_file": "src/sync/engine.py",
-      "source_location": "L21",
+      "source_location": "L36",
       "_origin": "ast",
       "id": "sync_engine_syncengine_sync_table",
       "community": 1,
@@ -2135,7 +2185,7 @@
       "label": "._truncate_table()",
       "file_type": "code",
       "source_file": "src/sync/engine.py",
-      "source_location": "L139",
+      "source_location": "L154",
       "_origin": "ast",
       "id": "sync_engine_syncengine_truncate_table",
       "community": 1,
@@ -2145,17 +2195,17 @@
       "label": "._build_sync_query()",
       "file_type": "code",
       "source_file": "src/sync/engine.py",
-      "source_location": "L165",
+      "source_location": "L180",
       "_origin": "ast",
       "id": "sync_engine_syncengine_build_sync_query",
-      "community": 12,
+      "community": 1,
       "norm_label": "._build_sync_query()"
     },
     {
       "label": "._process_rows()",
       "file_type": "code",
       "source_file": "src/sync/engine.py",
-      "source_location": "L200",
+      "source_location": "L215",
       "_origin": "ast",
       "id": "sync_engine_syncengine_process_rows",
       "community": 1,
@@ -2165,59 +2215,69 @@
       "label": "._record_label()",
       "file_type": "code",
       "source_file": "src/sync/engine.py",
-      "source_location": "L256",
+      "source_location": "L271",
       "_origin": "ast",
       "id": "sync_engine_syncengine_record_label",
-      "community": 12,
+      "community": 1,
       "norm_label": "._record_label()"
     },
     {
       "label": "._execute_batch_with_fallback()",
       "file_type": "code",
       "source_file": "src/sync/engine.py",
-      "source_location": "L264",
+      "source_location": "L279",
       "_origin": "ast",
       "id": "sync_engine_syncengine_execute_batch_with_fallback",
-      "community": 12,
+      "community": 1,
       "norm_label": "._execute_batch_with_fallback()"
     },
     {
       "label": "._execute_insert_batch()",
       "file_type": "code",
       "source_file": "src/sync/engine.py",
-      "source_location": "L324",
+      "source_location": "L339",
       "_origin": "ast",
       "id": "sync_engine_syncengine_execute_insert_batch",
-      "community": 12,
+      "community": 1,
       "norm_label": "._execute_insert_batch()"
     },
     {
       "label": "._execute_upsert_batch()",
       "file_type": "code",
       "source_file": "src/sync/engine.py",
-      "source_location": "L333",
+      "source_location": "L348",
       "_origin": "ast",
       "id": "sync_engine_syncengine_execute_upsert_batch",
-      "community": 12,
+      "community": 1,
       "norm_label": "._execute_upsert_batch()"
+    },
+    {
+      "label": "Build ON CONFLICT SET, honoring mapping.conflict_set_overrides.",
+      "file_type": "rationale",
+      "source_file": "src/sync/engine.py",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "sync_engine_rationale_13",
+      "community": 8,
+      "norm_label": "build on conflict set, honoring mapping.conflict_set_overrides."
     },
     {
       "label": "Engine principale per la sincronizzazione dati SAP",
       "file_type": "rationale",
       "source_file": "src/sync/engine.py",
-      "source_location": "L12",
+      "source_location": "L27",
       "_origin": "ast",
-      "id": "sync_engine_rationale_12",
-      "community": 12,
+      "id": "sync_engine_rationale_27",
+      "community": 1,
       "norm_label": "engine principale per la sincronizzazione dati sap"
     },
     {
       "label": "Sincronizza una tabella specifica usando il mapping",
       "file_type": "rationale",
       "source_file": "src/sync/engine.py",
-      "source_location": "L22",
+      "source_location": "L37",
       "_origin": "ast",
-      "id": "sync_engine_rationale_22",
+      "id": "sync_engine_rationale_37",
       "community": 1,
       "norm_label": "sincronizza una tabella specifica usando il mapping"
     },
@@ -2225,9 +2285,9 @@
       "label": "Svuota completamente una tabella PostgreSQL",
       "file_type": "rationale",
       "source_file": "src/sync/engine.py",
-      "source_location": "L140",
+      "source_location": "L155",
       "_origin": "ast",
-      "id": "sync_engine_rationale_140",
+      "id": "sync_engine_rationale_155",
       "community": 1,
       "norm_label": "svuota completamente una tabella postgresql"
     },
@@ -2235,19 +2295,19 @@
       "label": "Costruisce la query di sincronizzazione",
       "file_type": "rationale",
       "source_file": "src/sync/engine.py",
-      "source_location": "L166",
+      "source_location": "L181",
       "_origin": "ast",
-      "id": "sync_engine_rationale_166",
-      "community": 12,
+      "id": "sync_engine_rationale_181",
+      "community": 1,
       "norm_label": "costruisce la query di sincronizzazione"
     },
     {
       "label": "Processa le righe dalla query SAP",
       "file_type": "rationale",
       "source_file": "src/sync/engine.py",
-      "source_location": "L201",
+      "source_location": "L216",
       "_origin": "ast",
-      "id": "sync_engine_rationale_201",
+      "id": "sync_engine_rationale_216",
       "community": 1,
       "norm_label": "processa le righe dalla query sap"
     },
@@ -2255,40 +2315,40 @@
       "label": "Identificativo leggibile di una riga per i log.",
       "file_type": "rationale",
       "source_file": "src/sync/engine.py",
-      "source_location": "L257",
+      "source_location": "L272",
       "_origin": "ast",
-      "id": "sync_engine_rationale_257",
-      "community": 12,
+      "id": "sync_engine_rationale_272",
+      "community": 1,
       "norm_label": "identificativo leggibile di una riga per i log."
     },
     {
       "label": "Esegue un batch; se fallisce, riprova riga per riga skippando quelle in errore.",
       "file_type": "rationale",
       "source_file": "src/sync/engine.py",
-      "source_location": "L265",
+      "source_location": "L280",
       "_origin": "ast",
-      "id": "sync_engine_rationale_265",
-      "community": 12,
+      "id": "sync_engine_rationale_280",
+      "community": 1,
       "norm_label": "esegue un batch; se fallisce, riprova riga per riga skippando quelle in errore."
     },
     {
       "label": "Esegue insert semplice di un batch di record (per truncate_insert)",
       "file_type": "rationale",
       "source_file": "src/sync/engine.py",
-      "source_location": "L325",
+      "source_location": "L340",
       "_origin": "ast",
-      "id": "sync_engine_rationale_325",
-      "community": 12,
+      "id": "sync_engine_rationale_340",
+      "community": 1,
       "norm_label": "esegue insert semplice di un batch di record (per truncate_insert)"
     },
     {
       "label": "Esegue upsert di un batch di record (per strategia normale)",
       "file_type": "rationale",
       "source_file": "src/sync/engine.py",
-      "source_location": "L334",
+      "source_location": "L349",
       "_origin": "ast",
-      "id": "sync_engine_rationale_334",
-      "community": 12,
+      "id": "sync_engine_rationale_349",
+      "community": 1,
       "norm_label": "esegue upsert di un batch di record (per strategia normale)"
     },
     {
@@ -2298,7 +2358,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "sync_magazzino_bootstrap",
-      "community": 29,
+      "community": 6,
       "norm_label": "magazzino_bootstrap.py"
     },
     {
@@ -2308,7 +2368,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "sync_magazzino_bootstrap_bootstrap_magazzino_from_sap",
-      "community": 29,
+      "community": 6,
       "norm_label": "bootstrap_magazzino_from_sap()"
     },
     {
@@ -2318,7 +2378,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "sync_magazzino_bootstrap_rationale_1",
-      "community": 29,
+      "community": 6,
       "norm_label": "crea/aggiorna righe magazzino da sap.anagrafica_articoli nel ciclo sap sync.  lo"
     },
     {
@@ -2328,7 +2388,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "sync_magazzino_bootstrap_rationale_40",
-      "community": 29,
+      "community": 6,
       "norm_label": "inserisce righe magazzino (quantita=0) per tutti gli articoli sap.     su confli"
     },
     {
@@ -2408,7 +2468,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "sync_reconciler",
-      "community": 36,
+      "community": 3,
       "norm_label": "reconciler.py"
     },
     {
@@ -2428,7 +2488,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "sync_reconciler_rationale_1",
-      "community": 36,
+      "community": 3,
       "norm_label": "riconciliazione rfq con ordini di acquisto sap.  per ogni richiesta di offerta"
     },
     {
@@ -2448,7 +2508,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "sync_services",
-      "community": 7,
+      "community": 1,
       "norm_label": "services.py"
     },
     {
@@ -2458,7 +2518,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "sync_services_syncstateservice",
-      "community": 7,
+      "community": 1,
       "norm_label": "syncstateservice"
     },
     {
@@ -2478,7 +2538,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "datetime",
-      "community": 0,
+      "community": 7,
       "norm_label": "datetime"
     },
     {
@@ -2498,7 +2558,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "sync_services_rationale_7",
-      "community": 7,
+      "community": 1,
       "norm_label": "servizio per gestire lo stato delle sincronizzazioni"
     },
     {
@@ -2568,7 +2628,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "utils_logger",
-      "community": 8,
+      "community": 1,
       "norm_label": "logger.py"
     },
     {
@@ -2578,7 +2638,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "utils_logger_coloredformatter",
-      "community": 8,
+      "community": 3,
       "norm_label": "coloredformatter"
     },
     {
@@ -2588,7 +2648,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "utils_logger_coloredformatter_format",
-      "community": 8,
+      "community": 3,
       "norm_label": ".format()"
     },
     {
@@ -2598,7 +2658,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "utils_logger_setup_logger",
-      "community": 8,
+      "community": 3,
       "norm_label": "setup_logger()"
     },
     {
@@ -2608,7 +2668,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "logger",
-      "community": 8,
+      "community": 1,
       "norm_label": "logger"
     },
     {
@@ -2618,7 +2678,7 @@
       "source_location": "L66",
       "_origin": "ast",
       "id": "utils_logger_setup_application_logger",
-      "community": 8,
+      "community": 3,
       "norm_label": "setup_application_logger()"
     },
     {
@@ -2628,7 +2688,7 @@
       "source_location": "L70",
       "_origin": "ast",
       "id": "utils_logger_setup_error_logger",
-      "community": 8,
+      "community": 3,
       "norm_label": "setup_error_logger()"
     },
     {
@@ -2638,7 +2698,7 @@
       "source_location": "L77",
       "_origin": "ast",
       "id": "utils_logger_setup_sync_logger",
-      "community": 8,
+      "community": 1,
       "norm_label": "setup_sync_logger()"
     },
     {
@@ -2678,7 +2738,7 @@
       "source_location": "L94",
       "_origin": "ast",
       "id": "utils_logger_log_sync_stats",
-      "community": 8,
+      "community": 1,
       "norm_label": "log_sync_stats()"
     },
     {
@@ -2688,7 +2748,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "utils_logger_rationale_9",
-      "community": 8,
+      "community": 3,
       "norm_label": "formatter colorato per output console"
     },
     {
@@ -2698,7 +2758,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "utils_logger_rationale_26",
-      "community": 8,
+      "community": 3,
       "norm_label": "configura un logger con le impostazioni standard"
     },
     {
@@ -2708,7 +2768,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "utils_logger_rationale_67",
-      "community": 8,
+      "community": 3,
       "norm_label": "configura il logger principale dell'applicazione"
     },
     {
@@ -2718,7 +2778,7 @@
       "source_location": "L71",
       "_origin": "ast",
       "id": "utils_logger_rationale_71",
-      "community": 8,
+      "community": 3,
       "norm_label": "configura un logger specifico per gli errori"
     },
     {
@@ -2728,7 +2788,7 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "utils_logger_rationale_78",
-      "community": 8,
+      "community": 1,
       "norm_label": "configura un logger specifico per la sincronizzazione di una tabella"
     },
     {
@@ -2758,8 +2818,38 @@
       "source_location": "L95",
       "_origin": "ast",
       "id": "utils_logger_rationale_95",
-      "community": 8,
+      "community": 1,
       "norm_label": "logga statistiche di sincronizzazione"
+    },
+    {
+      "label": "timezone_utils.py",
+      "file_type": "code",
+      "source_file": "src/utils/timezone_utils.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "utils_timezone_utils",
+      "community": 7,
+      "norm_label": "timezone_utils.py"
+    },
+    {
+      "label": "local_now()",
+      "file_type": "code",
+      "source_file": "src/utils/timezone_utils.py",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "utils_timezone_utils_local_now",
+      "community": 7,
+      "norm_label": "local_now()"
+    },
+    {
+      "label": "Return current (or given) instant in the application timezone.",
+      "file_type": "rationale",
+      "source_file": "src/utils/timezone_utils.py",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "utils_timezone_utils_rationale_9",
+      "community": 7,
+      "norm_label": "return current (or given) instant in the application timezone."
     },
     {
       "label": "transformers.py",
@@ -3278,7 +3368,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_magazzino_bootstrap",
-      "community": 29,
+      "community": 6,
       "norm_label": "test_magazzino_bootstrap.py"
     },
     {
@@ -3288,7 +3378,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "tests_test_magazzino_bootstrap_magazzinobootstraptestcase",
-      "community": 29,
+      "community": 6,
       "norm_label": "magazzinobootstraptestcase"
     },
     {
@@ -3298,7 +3388,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "tests_test_magazzino_bootstrap_magazzinobootstraptestcase_test_sql_uses_on_conflict_without_updating_quantita",
-      "community": 29,
+      "community": 6,
       "norm_label": ".test_sql_uses_on_conflict_without_updating_quantita()"
     },
     {
@@ -3308,7 +3398,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "tests_test_magazzino_bootstrap_magazzinobootstraptestcase_test_bootstrap_returns_rowcount",
-      "community": 29,
+      "community": 6,
       "norm_label": ".test_bootstrap_returns_rowcount()"
     },
     {
@@ -3318,7 +3408,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "tests_test_magazzino_bootstrap_magazzinobootstraptestcase_test_bootstrap_treats_none_rowcount_as_zero",
-      "community": 29,
+      "community": 6,
       "norm_label": ".test_bootstrap_treats_none_rowcount_as_zero()"
     },
     {
@@ -3368,7 +3458,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_ordini_acquisto",
-      "community": 31,
+      "community": 7,
       "norm_label": "test_ordini_acquisto.py"
     },
     {
@@ -3378,7 +3468,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "tests_test_ordini_acquisto_testordiniacquistosync",
-      "community": 31,
+      "community": 7,
       "norm_label": "testordiniacquistosync"
     },
     {
@@ -3388,7 +3478,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "tests_test_ordini_acquisto_testordiniacquistosync_test_always_full_sync_skips_delta_filter",
-      "community": 31,
+      "community": 7,
       "norm_label": ".test_always_full_sync_skips_delta_filter()"
     },
     {
@@ -3398,8 +3488,178 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "tests_test_ordini_acquisto_testordiniacquistosync_test_doc_status_mapping",
-      "community": 31,
+      "community": 7,
       "norm_label": ".test_doc_status_mapping()"
+    },
+    {
+      "label": "test_preserve_scorta_minima.py",
+      "file_type": "code",
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_test_preserve_scorta_minima",
+      "community": 12,
+      "norm_label": "test_preserve_scorta_minima.py"
+    },
+    {
+      "label": "PreserveScortaMinimaRuleTestCase",
+      "file_type": "code",
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase",
+      "community": 12,
+      "norm_label": "preservescortaminimaruletestcase"
+    },
+    {
+      "label": ".test_preserves_for_modula()",
+      "file_type": "code",
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_preserves_for_modula",
+      "community": 12,
+      "norm_label": ".test_preserves_for_modula()"
+    },
+    {
+      "label": ".test_preserves_for_deposita()",
+      "file_type": "code",
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_preserves_for_deposita",
+      "community": 12,
+      "norm_label": ".test_preserves_for_deposita()"
+    },
+    {
+      "label": ".test_does_not_preserve_for_ricambi()",
+      "file_type": "code",
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_does_not_preserve_for_ricambi",
+      "community": 12,
+      "norm_label": ".test_does_not_preserve_for_ricambi()"
+    },
+    {
+      "label": ".test_does_not_preserve_when_categoria_missing()",
+      "file_type": "code",
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_does_not_preserve_when_categoria_missing",
+      "community": 12,
+      "norm_label": ".test_does_not_preserve_when_categoria_missing()"
+    },
+    {
+      "label": ".test_incoming_ricambi_does_not_preserve_even_if_was_gescor()",
+      "file_type": "code",
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_incoming_ricambi_does_not_preserve_even_if_was_gescor",
+      "community": 12,
+      "norm_label": ".test_incoming_ricambi_does_not_preserve_even_if_was_gescor()"
+    },
+    {
+      "label": "test_scorta_minima_on_conflict.py",
+      "file_type": "code",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_test_scorta_minima_on_conflict",
+      "community": 8,
+      "norm_label": "test_scorta_minima_on_conflict.py"
+    },
+    {
+      "label": "ScortaMinimaOnConflictTestCase",
+      "file_type": "code",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase",
+      "community": 8,
+      "norm_label": "scortaminimaonconflicttestcase"
+    },
+    {
+      "label": ".test_case_keeps_existing_value_for_gescor_categoria()",
+      "file_type": "code",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase_test_case_keeps_existing_value_for_gescor_categoria",
+      "community": 8,
+      "norm_label": ".test_case_keeps_existing_value_for_gescor_categoria()"
+    },
+    {
+      "label": ".test_mapping_registers_scorta_minima_conflict_override()",
+      "file_type": "code",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase_test_mapping_registers_scorta_minima_conflict_override",
+      "community": 8,
+      "norm_label": ".test_mapping_registers_scorta_minima_conflict_override()"
+    },
+    {
+      "label": ".test_conflict_set_uses_case_for_scorta_minima_not_excluded()",
+      "file_type": "code",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase_test_conflict_set_uses_case_for_scorta_minima_not_excluded",
+      "community": 8,
+      "norm_label": ".test_conflict_set_uses_case_for_scorta_minima_not_excluded()"
+    },
+    {
+      "label": ".test_tables_without_override_still_use_excluded_values()",
+      "file_type": "code",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase_test_tables_without_override_still_use_excluded_values",
+      "community": 8,
+      "norm_label": ".test_tables_without_override_still_use_excluded_values()"
+    },
+    {
+      "label": "test_timezone_utils.py",
+      "file_type": "code",
+      "source_file": "tests/test_timezone_utils.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_test_timezone_utils",
+      "community": 7,
+      "norm_label": "test_timezone_utils.py"
+    },
+    {
+      "label": "LocalNowTestCase",
+      "file_type": "code",
+      "source_file": "tests/test_timezone_utils.py",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "tests_test_timezone_utils_localnowtestcase",
+      "community": 7,
+      "norm_label": "localnowtestcase"
+    },
+    {
+      "label": ".test_converts_utc_to_app_timezone()",
+      "file_type": "code",
+      "source_file": "tests/test_timezone_utils.py",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "tests_test_timezone_utils_localnowtestcase_test_converts_utc_to_app_timezone",
+      "community": 7,
+      "norm_label": ".test_converts_utc_to_app_timezone()"
+    },
+    {
+      "label": ".test_winter_time_offset()",
+      "file_type": "code",
+      "source_file": "tests/test_timezone_utils.py",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "tests_test_timezone_utils_localnowtestcase_test_winter_time_offset",
+      "community": 7,
+      "norm_label": ".test_winter_time_offset()"
     },
     {
       "label": "README.md",
@@ -3772,6 +4032,17 @@
       "target": "utils_logger_setup_error_logger"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "main",
+      "target": "utils_timezone_utils_local_now",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
@@ -3796,11 +4067,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L47",
+      "source_location": "L49",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "main_rationale_47",
-      "target": "main_get_sync_interval"
+      "source": "main_rationale_49",
+      "target": "main_get_sync_interval",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -3828,11 +4099,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L66",
+      "source_location": "L68",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "main_rationale_66",
-      "target": "main_cleanup_orphan_order_headers"
+      "source": "main_rationale_68",
+      "target": "main_cleanup_orphan_order_headers",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -3860,11 +4131,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L95",
+      "source_location": "L97",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "main_rationale_95",
-      "target": "main_cleanup_orphan_entrata_merci_lines"
+      "source": "main_rationale_97",
+      "target": "main_cleanup_orphan_entrata_merci_lines",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -3881,11 +4152,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L117",
+      "source_location": "L119",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "main_rationale_117",
-      "target": "main_sync_single_table"
+      "source": "main_rationale_119",
+      "target": "main_sync_single_table",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -3935,11 +4206,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L136",
+      "source_location": "L138",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "main_rationale_136",
-      "target": "main_run_full_sync"
+      "source": "main_rationale_138",
+      "target": "main_run_full_sync",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -3956,11 +4227,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L214",
+      "source_location": "L216",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "main_rationale_214",
-      "target": "main_get_scheduler_base_url"
+      "source": "main_rationale_216",
+      "target": "main_get_scheduler_base_url",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -3977,11 +4248,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L219",
+      "source_location": "L221",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "main_rationale_219",
-      "target": "main_scheduler_auth_headers"
+      "source": "main_rationale_221",
+      "target": "main_scheduler_auth_headers",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -3998,11 +4269,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L227",
+      "source_location": "L229",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "main_rationale_227",
-      "target": "main_trigger_scheduled_notifications"
+      "source": "main_rationale_229",
+      "target": "main_trigger_scheduled_notifications",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -4031,6 +4302,17 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
+      "source_location": "L256",
+      "weight": 1.0,
+      "source": "main_trigger_scheduled_notifications",
+      "target": "utils_timezone_utils_local_now",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
       "source_location": "L414",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -4041,11 +4323,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L322",
+      "source_location": "L324",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "main_rationale_322",
-      "target": "main_scheduler_loop"
+      "source": "main_rationale_324",
+      "target": "main_scheduler_loop",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -5364,9 +5646,9 @@
       "source_file": "src/mappings/anagrafica_articoli.py",
       "source_location": "L125",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mappings_anagrafica_articoli",
-      "target": "mappings_anagrafica_articoli_cleanup_obsolete_articoli",
-      "confidence_score": 1.0
+      "target": "mappings_anagrafica_articoli_cleanup_obsolete_articoli"
     },
     {
       "relation": "contains",
@@ -5427,6 +5709,26 @@
       "confidence_score": 1.0,
       "source": "mappings_anagrafica_articoli",
       "target": "mappings_anagrafica_articoli_sanitize_art_equivalente"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/mappings/anagrafica_articoli.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "mappings_anagrafica_articoli",
+      "target": "mappings_anagrafica_articoli_scorta_minima_on_conflict",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/mappings/anagrafica_articoli.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "mappings_anagrafica_articoli",
+      "target": "mappings_anagrafica_articoli_should_preserve_scorta_minima",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -5604,6 +5906,114 @@
       "target": "mappings_anagrafica_articoli"
     },
     {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/mappings/anagrafica_articoli.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "mappings_anagrafica_articoli_rationale_14",
+      "target": "mappings_anagrafica_articoli_should_preserve_scorta_minima",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_test_preserve_scorta_minima",
+      "target": "mappings_anagrafica_articoli_should_preserve_scorta_minima",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_does_not_preserve_for_ricambi",
+      "target": "mappings_anagrafica_articoli_should_preserve_scorta_minima"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_does_not_preserve_when_categoria_missing",
+      "target": "mappings_anagrafica_articoli_should_preserve_scorta_minima"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_incoming_ricambi_does_not_preserve_even_if_was_gescor",
+      "target": "mappings_anagrafica_articoli_should_preserve_scorta_minima"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_preserves_for_deposita",
+      "target": "mappings_anagrafica_articoli_should_preserve_scorta_minima"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_preserves_for_modula",
+      "target": "mappings_anagrafica_articoli_should_preserve_scorta_minima"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/mappings/anagrafica_articoli.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "mappings_anagrafica_articoli_rationale_19",
+      "target": "mappings_anagrafica_articoli_scorta_minima_on_conflict",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "tests_test_scorta_minima_on_conflict",
+      "target": "mappings_anagrafica_articoli_scorta_minima_on_conflict",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase_test_case_keeps_existing_value_for_gescor_categoria",
+      "target": "mappings_anagrafica_articoli_scorta_minima_on_conflict"
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
@@ -5621,9 +6031,9 @@
       "source_file": "src/mappings/anagrafica_articoli.py",
       "source_location": "L188",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mappings_anagrafica_articoli_post_sync_articoli",
-      "target": "mappings_anagrafica_articoli_load_sap_item_codes",
-      "confidence_score": 1.0
+      "target": "mappings_anagrafica_articoli_load_sap_item_codes"
     },
     {
       "relation": "calls",
@@ -5640,11 +6050,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L25",
+      "source_location": "L43",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mappings_anagrafica_articoli_rationale_25",
-      "target": "mappings_anagrafica_articoli_load_sap_item_codes"
+      "source": "mappings_anagrafica_articoli_rationale_43",
+      "target": "mappings_anagrafica_articoli_load_sap_item_codes",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -5672,11 +6082,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L58",
+      "source_location": "L76",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mappings_anagrafica_articoli_rationale_58",
-      "target": "mappings_anagrafica_articoli_sanitize_art_equivalente"
+      "source": "mappings_anagrafica_articoli_rationale_76",
+      "target": "mappings_anagrafica_articoli_sanitize_art_equivalente",
+      "confidence_score": 1.0
     },
     {
       "relation": "references",
@@ -5814,11 +6224,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L91",
+      "source_location": "L109",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mappings_anagrafica_articoli_rationale_91",
-      "target": "mappings_anagrafica_articoli_post_transform_articoli"
+      "source": "mappings_anagrafica_articoli_rationale_109",
+      "target": "mappings_anagrafica_articoli_post_transform_articoli",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -5827,17 +6237,17 @@
       "source_file": "src/mappings/anagrafica_articoli.py",
       "source_location": "L189",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mappings_anagrafica_articoli_post_sync_articoli",
-      "target": "mappings_anagrafica_articoli_cleanup_obsolete_articoli",
-      "confidence_score": 1.0
+      "target": "mappings_anagrafica_articoli_cleanup_obsolete_articoli"
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L126",
+      "source_location": "L144",
       "weight": 1.0,
-      "source": "mappings_anagrafica_articoli_rationale_126",
+      "source": "mappings_anagrafica_articoli_rationale_144",
       "target": "mappings_anagrafica_articoli_cleanup_obsolete_articoli",
       "confidence_score": 1.0
     },
@@ -5848,9 +6258,9 @@
       "source_file": "tests/test_anagrafica_articoli_cleanup.py",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_anagrafica_articoli_cleanup",
-      "target": "mappings_anagrafica_articoli_cleanup_obsolete_articoli",
-      "confidence_score": 1.0
+      "target": "mappings_anagrafica_articoli_cleanup_obsolete_articoli"
     },
     {
       "relation": "calls",
@@ -5944,19 +6354,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L126",
+      "source_location": "L200",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mappings_anagrafica_articoli_rationale_126",
-      "target": "mappings_anagrafica_articoli_post_sync_articoli"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L182",
-      "weight": 1.0,
-      "source": "mappings_anagrafica_articoli_rationale_182",
+      "source": "mappings_anagrafica_articoli_rationale_200",
       "target": "mappings_anagrafica_articoli_post_sync_articoli",
       "confidence_score": 1.0
     },
@@ -5964,9 +6364,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/mappings/anagrafica_articoli.py",
-      "source_location": "L228",
+      "source_location": "L246",
       "weight": 1.0,
-      "source": "mappings_anagrafica_articoli_rationale_228",
+      "source": "mappings_anagrafica_articoli_rationale_246",
       "target": "mappings_anagrafica_articoli_sync_assoc_articoli_macchina",
       "confidence_score": 1.0
     },
@@ -6404,41 +6804,41 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/mappings/base.py",
-      "source_location": "L50",
+      "source_location": "L53",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mappings_base_rationale_50",
-      "target": "mappings_base_tablemapping_get_primary_key_columns"
+      "source": "mappings_base_rationale_53",
+      "target": "mappings_base_tablemapping_get_primary_key_columns",
+      "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/mappings/base.py",
-      "source_location": "L54",
+      "source_location": "L57",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mappings_base_rationale_54",
-      "target": "mappings_base_tablemapping_get_pg_primary_key_columns"
+      "source": "mappings_base_rationale_57",
+      "target": "mappings_base_tablemapping_get_pg_primary_key_columns",
+      "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/mappings/base.py",
-      "source_location": "L58",
+      "source_location": "L61",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mappings_base_rationale_58",
-      "target": "mappings_base_tablemapping_requires_truncate"
+      "source": "mappings_base_rationale_61",
+      "target": "mappings_base_tablemapping_requires_truncate",
+      "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/mappings/base.py",
-      "source_location": "L62",
+      "source_location": "L65",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mappings_base_rationale_62",
-      "target": "mappings_base_tablemapping_transform_row"
+      "source": "mappings_base_rationale_65",
+      "target": "mappings_base_tablemapping_transform_row",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -7302,6 +7702,27 @@
       "target": "models_anagrafica_articoli_sap_anagrafichearticoli_repr"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tests_test_scorta_minima_on_conflict",
+      "target": "models_anagrafica_articoli_sap_anagrafichearticoli",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L9",
+      "weight": 0.8,
+      "source": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase",
+      "target": "models_anagrafica_articoli_sap_anagrafichearticoli",
+      "confidence_score": 0.5
+    },
+    {
       "relation": "inherits",
       "confidence": "EXTRACTED",
       "source_file": "src/models/anagrafiche_business_partner.py",
@@ -8040,6 +8461,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/sync/engine.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "sync_engine",
+      "target": "sync_engine_build_conflict_update_set",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sync/engine.py",
       "source_location": "L11",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -8149,11 +8580,65 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/sync/engine.py",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
+      "source": "sync_engine_rationale_13",
+      "target": "sync_engine_build_conflict_update_set",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sync/engine.py",
+      "source_location": "L371",
+      "weight": 1.0,
+      "source": "sync_engine_syncengine_execute_upsert_batch",
+      "target": "sync_engine_build_conflict_update_set",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_test_scorta_minima_on_conflict",
+      "target": "sync_engine_build_conflict_update_set",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source": "sync_engine_rationale_12",
-      "target": "sync_engine_syncengine"
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase_test_conflict_set_uses_case_for_scorta_minima_not_excluded",
+      "target": "sync_engine_build_conflict_update_set"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase_test_tables_without_override_still_use_excluded_values",
+      "target": "sync_engine_build_conflict_update_set"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sync/engine.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "sync_engine_rationale_27",
+      "target": "sync_engine_syncengine",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -8313,11 +8798,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/sync/engine.py",
-      "source_location": "L22",
+      "source_location": "L37",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "sync_engine_rationale_22",
-      "target": "sync_engine_syncengine_sync_table"
+      "source": "sync_engine_rationale_37",
+      "target": "sync_engine_syncengine_sync_table",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -8411,11 +8896,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/sync/engine.py",
-      "source_location": "L140",
+      "source_location": "L155",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "sync_engine_rationale_140",
-      "target": "sync_engine_syncengine_truncate_table"
+      "source": "sync_engine_rationale_155",
+      "target": "sync_engine_syncengine_truncate_table",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -8443,21 +8928,21 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/sync/engine.py",
-      "source_location": "L166",
+      "source_location": "L181",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "sync_engine_rationale_166",
-      "target": "sync_engine_syncengine_build_sync_query"
+      "source": "sync_engine_rationale_181",
+      "target": "sync_engine_syncengine_build_sync_query",
+      "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/sync/engine.py",
-      "source_location": "L201",
+      "source_location": "L216",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "sync_engine_rationale_201",
-      "target": "sync_engine_syncengine_process_rows"
+      "source": "sync_engine_rationale_216",
+      "target": "sync_engine_syncengine_process_rows",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -8496,11 +8981,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/sync/engine.py",
-      "source_location": "L257",
+      "source_location": "L272",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "sync_engine_rationale_257",
-      "target": "sync_engine_syncengine_record_label"
+      "source": "sync_engine_rationale_272",
+      "target": "sync_engine_syncengine_record_label",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -8517,11 +9002,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/sync/engine.py",
-      "source_location": "L265",
+      "source_location": "L280",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "sync_engine_rationale_265",
-      "target": "sync_engine_syncengine_execute_batch_with_fallback"
+      "source": "sync_engine_rationale_280",
+      "target": "sync_engine_syncengine_execute_batch_with_fallback",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -8571,21 +9056,21 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/sync/engine.py",
-      "source_location": "L325",
+      "source_location": "L340",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "sync_engine_rationale_325",
-      "target": "sync_engine_syncengine_execute_insert_batch"
+      "source": "sync_engine_rationale_340",
+      "target": "sync_engine_syncengine_execute_insert_batch",
+      "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/sync/engine.py",
-      "source_location": "L334",
+      "source_location": "L349",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "sync_engine_rationale_334",
-      "target": "sync_engine_syncengine_execute_upsert_batch"
+      "source": "sync_engine_rationale_349",
+      "target": "sync_engine_syncengine_execute_upsert_batch",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -8921,6 +9406,39 @@
       "confidence_score": 1.0,
       "source": "tests_test_ordini_acquisto",
       "target": "datetime"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_timezone_utils.py",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "tests_test_timezone_utils",
+      "target": "datetime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/utils/timezone_utils.py",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "utils_timezone_utils",
+      "target": "datetime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/utils/timezone_utils.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "utils_timezone_utils_local_now",
+      "target": "datetime",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -9389,6 +9907,59 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "src/utils/timezone_utils.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "utils_timezone_utils",
+      "target": "utils_timezone_utils_local_now",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_timezone_utils.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_test_timezone_utils",
+      "target": "utils_timezone_utils_local_now",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_timezone_utils.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_test_timezone_utils_localnowtestcase_test_converts_utc_to_app_timezone",
+      "target": "utils_timezone_utils_local_now"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_timezone_utils.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tests_test_timezone_utils_localnowtestcase_test_winter_time_offset",
+      "target": "utils_timezone_utils_local_now"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/utils/timezone_utils.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "utils_timezone_utils_rationale_9",
+      "target": "utils_timezone_utils_local_now",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "src/utils/transformers.py",
       "source_location": "L80",
       "weight": 1.0,
@@ -9564,9 +10135,9 @@
       "source_file": "tests/test_anagrafica_articoli_cleanup.py",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_anagrafica_articoli_cleanup",
-      "target": "tests_test_anagrafica_articoli_cleanup_anagraficaarticolicleanuptestcase",
-      "confidence_score": 1.0
+      "target": "tests_test_anagrafica_articoli_cleanup_anagraficaarticolicleanuptestcase"
     },
     {
       "relation": "method",
@@ -9574,9 +10145,9 @@
       "source_file": "tests/test_anagrafica_articoli_cleanup.py",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_anagrafica_articoli_cleanup_anagraficaarticolicleanuptestcase",
-      "target": "tests_test_anagrafica_articoli_cleanup_anagraficaarticolicleanuptestcase_test_cleanup_deletes_related_rows_for_obsolete_articles",
-      "confidence_score": 1.0
+      "target": "tests_test_anagrafica_articoli_cleanup_anagraficaarticolicleanuptestcase_test_cleanup_deletes_related_rows_for_obsolete_articles"
     },
     {
       "relation": "method",
@@ -9584,9 +10155,9 @@
       "source_file": "tests/test_anagrafica_articoli_cleanup.py",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_anagrafica_articoli_cleanup_anagraficaarticolicleanuptestcase",
-      "target": "tests_test_anagrafica_articoli_cleanup_anagraficaarticolicleanuptestcase_test_skip_cleanup_when_all_pg_rows_are_valid",
-      "confidence_score": 1.0
+      "target": "tests_test_anagrafica_articoli_cleanup_anagraficaarticolicleanuptestcase_test_skip_cleanup_when_all_pg_rows_are_valid"
     },
     {
       "relation": "method",
@@ -9594,9 +10165,9 @@
       "source_file": "tests/test_anagrafica_articoli_cleanup.py",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_anagrafica_articoli_cleanup_anagraficaarticolicleanuptestcase",
-      "target": "tests_test_anagrafica_articoli_cleanup_anagraficaarticolicleanuptestcase_test_skip_cleanup_when_no_valid_codes",
-      "confidence_score": 1.0
+      "target": "tests_test_anagrafica_articoli_cleanup_anagraficaarticolicleanuptestcase_test_skip_cleanup_when_no_valid_codes"
     },
     {
       "relation": "contains",
@@ -9941,6 +10512,146 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tests_test_preserve_scorta_minima",
+      "target": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase",
+      "target": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_does_not_preserve_for_ricambi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase",
+      "target": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_does_not_preserve_when_categoria_missing",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase",
+      "target": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_incoming_ricambi_does_not_preserve_even_if_was_gescor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase",
+      "target": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_preserves_for_deposita",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_preserve_scorta_minima.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase",
+      "target": "tests_test_preserve_scorta_minima_preservescortaminimaruletestcase_test_preserves_for_modula",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "tests_test_scorta_minima_on_conflict",
+      "target": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase",
+      "target": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase_test_case_keeps_existing_value_for_gescor_categoria",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase",
+      "target": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase_test_conflict_set_uses_case_for_scorta_minima_not_excluded",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase",
+      "target": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase_test_mapping_registers_scorta_minima_conflict_override",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_scorta_minima_on_conflict.py",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase",
+      "target": "tests_test_scorta_minima_on_conflict_scortaminimaonconflicttestcase_test_tables_without_override_still_use_excluded_values",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_timezone_utils.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_test_timezone_utils",
+      "target": "tests_test_timezone_utils_localnowtestcase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_timezone_utils.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tests_test_timezone_utils_localnowtestcase",
+      "target": "tests_test_timezone_utils_localnowtestcase_test_converts_utc_to_app_timezone",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_timezone_utils.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "tests_test_timezone_utils_localnowtestcase",
+      "target": "tests_test_timezone_utils_localnowtestcase_test_winter_time_offset",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "README.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -10060,5 +10771,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "b3eacffe25e4e71f4d8c9b98b3457809975529e6"
+  "built_at_commit": "afe07c962ee410289d7c48640080a79452c1c3b2"
 }

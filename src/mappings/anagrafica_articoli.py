@@ -2,10 +2,28 @@ from .base import SyncStrategy, TableMapping
 from ..models.anagrafica_articoli import SAP_AnagraficheArticoli
 from ..utils.transformers import safe_datetime, safe_string, safe_float, safe_int
 from typing import Dict, Any, Optional, Set
-from sqlalchemy import text
+from sqlalchemy import case, text
 import logging
 
 logger = logging.getLogger(__name__)
+
+GESCOR_CATEGORIE = frozenset({"MODULA", "DEPOSITA"})
+
+
+def should_preserve_scorta_minima(incoming_categoria: Optional[str]) -> bool:
+    """True when SAP MinLevel must not overwrite enrichment-owned scorta_minima."""
+    return incoming_categoria in GESCOR_CATEGORIE
+
+
+def scorta_minima_on_conflict(stmt, table):
+    """Keep existing scorta_minima for incoming Gescor rows; take SAP MinLevel otherwise."""
+    return case(
+        (
+            stmt.excluded.categoria.in_(tuple(GESCOR_CATEGORIE)),
+            table.c.scorta_minima,
+        ),
+        else_=stmt.excluded.scorta_minima,
+    )
 
 _sap_item_codes: Optional[Set[str]] = None
 _debug_art_eq_stats: Dict[str, Any] = {
@@ -330,4 +348,7 @@ MAPPING_ANAGRAFICHE_ARTICOLI = TableMapping(
     pre_sync_callback=_pre_sync_articoli,
     post_transform=_post_transform_articoli,
     post_sync_callback=_post_sync_articoli,
+    conflict_set_overrides={
+        "scorta_minima": scorta_minima_on_conflict,
+    },
 )

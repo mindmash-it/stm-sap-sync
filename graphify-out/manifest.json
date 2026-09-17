@@ -5,8 +5,8 @@
     "semantic_hash": ""
   },
   "main.py": {
-    "mtime": 1782298960.8407311,
-    "ast_hash": "71b49ff9a84eac30d28a7aa47daa1d5c",
+    "mtime": 1787209674.5489137,
+    "ast_hash": "b293907e1ad35d78f258773c3eae98eb",
     "semantic_hash": ""
   },
   "migrations/002_add_email_to_anagrafica_business_partner.sql": {
@@ -65,7 +65,7 @@
     "semantic_hash": ""
   },
   "scripts/test_odbc_diagnose.py": {
-    "mtime": 1784649246.5138273,
+    "mtime": 1787230708.438524,
     "ast_hash": "8dcfe338b971b3dd9adce6b5ee6c2e79",
     "semantic_hash": ""
   },
@@ -80,17 +80,17 @@
     "semantic_hash": ""
   },
   "scripts/test_odbc_encrypt_variants.py": {
-    "mtime": 1784649246.52312,
+    "mtime": 1787230708.4495122,
     "ast_hash": "41e66c003b295e0f17262f637f8718d2",
     "semantic_hash": ""
   },
   "scripts/test_odbc_legacy_driver.py": {
-    "mtime": 1784649246.52312,
+    "mtime": 1787230708.4495122,
     "ast_hash": "128aa78605b7f87bb05ba7417954d5d7",
     "semantic_hash": ""
   },
   "scripts/test_tcp_source_ip.py": {
-    "mtime": 1784649246.5138273,
+    "mtime": 1787230708.438524,
     "ast_hash": "6476db72150c29ba5b78e94db9affee5",
     "semantic_hash": ""
   },
@@ -135,8 +135,8 @@
     "semantic_hash": ""
   },
   "src/mappings/anagrafica_articoli.py": {
-    "mtime": 1784654099.6348064,
-    "ast_hash": "8af19aba04b59965a3dd0a152696f1c1",
+    "mtime": 1787232127.5353413,
+    "ast_hash": "b4b576eb7cc731316888aea0d16b43da",
     "semantic_hash": ""
   },
   "src/mappings/anagrafiche_business_partner.py": {
@@ -145,12 +145,12 @@
     "semantic_hash": ""
   },
   "src/mappings/base.py": {
-    "mtime": 1784649246.52312,
-    "ast_hash": "1fb4f0e301f4cc4a0618f928aa499055",
+    "mtime": 1787232125.2752037,
+    "ast_hash": "254129548a95630db36bf40e297cf46e",
     "semantic_hash": ""
   },
   "src/mappings/catalogo_business_partner.py": {
-    "mtime": 1784649246.5148263,
+    "mtime": 1787230708.446916,
     "ast_hash": "ca690deb281efefffe35e94fb8e06c45",
     "semantic_hash": ""
   },
@@ -240,8 +240,8 @@
     "semantic_hash": ""
   },
   "src/sync/engine.py": {
-    "mtime": 1784649246.5239134,
-    "ast_hash": "ca7e372bea0df00c71b6b887a99e0ab1",
+    "mtime": 1787232127.4969795,
+    "ast_hash": "825d97a8705edc4c5d690cb39dc9e407",
     "semantic_hash": ""
   },
   "src/sync/magazzino_bootstrap.py": {
@@ -295,7 +295,7 @@
     "semantic_hash": ""
   },
   "tests/test_database_url.py": {
-    "mtime": 1784649246.52312,
+    "mtime": 1787230708.4495122,
     "ast_hash": "e639de8e236716d26dc0fa1b193c5a26",
     "semantic_hash": ""
   },
@@ -315,7 +315,7 @@
     "semantic_hash": ""
   },
   "tests/test_modula_enrichment.py": {
-    "mtime": 1784649246.5148263,
+    "mtime": 1787230708.4495122,
     "ast_hash": "a1752bc5b8e9de6a0fe8a160d21a08ef",
     "semantic_hash": ""
   },
@@ -345,8 +345,28 @@
     "semantic_hash": ""
   },
   "tests/test_anagrafica_articoli_cleanup.py": {
-    "mtime": 1784654100.478391,
+    "mtime": 1784791352.5409606,
     "ast_hash": "673c2f8d1bac6b4bc002367074cc8633",
+    "semantic_hash": ""
+  },
+  "src/utils/timezone_utils.py": {
+    "mtime": 1787209673.658,
+    "ast_hash": "daeed6b48e3a58e6b21533ede816f4c7",
+    "semantic_hash": ""
+  },
+  "tests/test_preserve_scorta_minima.py": {
+    "mtime": 1787232055.6928391,
+    "ast_hash": "8dfce30616680bb36bdf38b44c39830e",
+    "semantic_hash": ""
+  },
+  "tests/test_scorta_minima_on_conflict.py": {
+    "mtime": 1787232244.3947513,
+    "ast_hash": "b4f02d60ee234083528dad524217a164",
+    "semantic_hash": ""
+  },
+  "tests/test_timezone_utils.py": {
+    "mtime": 1787209682.715211,
+    "ast_hash": "27874a585cec4dc97aced8945831cd16",
     "semantic_hash": ""
   }
 }

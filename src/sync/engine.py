@@ -8,6 +8,21 @@ from ..mappings.base import SyncStrategy
 from ..utils.logger import setup_sync_logger, setup_error_logger, log_performance, log_database_error, log_sync_stats
 from .services import SyncStateService
 
+
+def build_conflict_update_set(stmt, mapping, update_columns):
+    """Build ON CONFLICT SET, honoring mapping.conflict_set_overrides."""
+    table = mapping.pg_model.__table__
+    overrides = mapping.conflict_set_overrides or {}
+    set_ = {}
+    for col_name in update_columns:
+        override = overrides.get(col_name)
+        if override is not None:
+            set_[col_name] = override(stmt, table)
+        else:
+            set_[col_name] = stmt.excluded[col_name]
+    return set_
+
+
 class SyncEngine:
     """Engine principale per la sincronizzazione dati SAP"""
     
@@ -353,7 +368,7 @@ class SyncEngine:
         if update_columns:
             stmt = stmt.on_conflict_do_update(
                 index_elements=pg_primary_keys,
-                set_={col_name: stmt.excluded[col_name] for col_name in update_columns}
+                set_=build_conflict_update_set(stmt, mapping, update_columns),
             )
         else:
             # Se tutte le colonne sono PK, usa ON CONFLICT DO NOTHING
