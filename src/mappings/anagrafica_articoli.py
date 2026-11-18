@@ -25,6 +25,12 @@ def scorta_minima_on_conflict(stmt, table):
         else_=stmt.excluded.scorta_minima,
     )
 
+def is_ordine_a_programma(value: Any) -> bool:
+    """True when OITM.U_Pezzatura is 'PROGRAMMA' (case and surrounding spaces ignored)."""
+    if value is None:
+        return False
+    return str(value).strip().upper() == "PROGRAMMA"
+
 _sap_item_codes: Optional[Set[str]] = None
 _debug_art_eq_stats: Dict[str, Any] = {
     "raw_nonempty": 0,
@@ -132,6 +138,8 @@ def _post_transform_articoli(row: Dict[str, Any]) -> Dict[str, Any]:
         row["categoria"] = None
 
     row["art_equivalente"] = _sanitize_art_equivalente(row.get("art_equivalente"))
+
+    row["ordine_a_programma"] = is_ordine_a_programma(row.pop("_pezzatura", None))
 
     categoria = row.get("categoria")
     if categoria in ("RICAMBI", "MODULA"):
@@ -288,6 +296,7 @@ SELECT
     o.U_Dev_ArtBase,
     o.MinLevel,
     o.ReorderQty,
+    o.U_Pezzatura,
     COALESCE(
         NULLIF(LTRIM(RTRIM(o.CardCode)), ''),
         NULLIF(LTRIM(RTRIM(o.U_SFT_FAMILY_LEV2)), '')
@@ -320,6 +329,7 @@ MAPPING_ANAGRAFICHE_ARTICOLI = TableMapping(
         "U_Dev_ArtBase": "note_acquisti",  
         "MinLevel": "scorta_minima",
         "ReorderQty": "qty_riordino",
+        "U_Pezzatura": "_pezzatura",  # Campo temporaneo per derivare ordine_a_programma
         "QryGroup14": "_qry_group14",  # Campo temporaneo per derivare categoria
         "QryGroup15": "_qry_group15",  # Campo temporaneo per derivare categoria
         "QryGroup16": "_qry_group16",  # Campo temporaneo per derivare categoria

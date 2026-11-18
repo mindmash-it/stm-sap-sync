@@ -1,4 +1,4 @@
-from sqlalchemy import Column, Float, String, DateTime
+from sqlalchemy import Boolean, Column, Float, String, DateTime
 from .base import Base
 
 class SAP_AnagraficheArticoli(Base):
@@ -25,6 +25,7 @@ class SAP_AnagraficheArticoli(Base):
     qta_x_conf = Column(Float, default=1.0)
     art_equivalente = Column(String)  # OITM.U_SFT_SUBCAT
     last_synced_at = Column(DateTime)
+    ordine_a_programma = Column(Boolean, nullable=False, default=False)  # OITM.U_Pezzatura = PROGRAMMA
     
     def __repr__(self):
         return f"<SAP_AnagraficheArticoli(id='{self.id}', description='{self.description}')>"
