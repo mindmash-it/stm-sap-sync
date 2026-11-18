@@ -245,7 +245,8 @@ def _trigger_scheduled_notifications(logger, now: 'datetime') -> None:
                 "SELECT key, value FROM settings WHERE key IN ("
                 "'rfq_digest_enabled','rfq_digest_hour',"
                 "'understock_report_enabled','understock_report_hour',"
-                "'intervention_reminder_enabled','intervention_reminder_hour')"
+                "'intervention_reminder_enabled','intervention_reminder_hour',"
+                "'programma_esaurimento_enabled','programma_esaurimento_hour')"
             )).fetchall()
         engine.dispose()
         cfg_map = {r[0]: r[1] for r in rows}
@@ -292,6 +293,25 @@ def _trigger_scheduled_notifications(logger, now: 'datetime') -> None:
                     logger.warning(f"understock_report trigger HTTP {resp.status_code}: {resp.text[:200]}")
             except Exception as e:
                 logger.warning(f"understock_report trigger error: {e}")
+
+    # Ordini a programma in esaurimento
+    if str(cfg_map.get('programma_esaurimento_enabled', 'false')).lower() == 'true':
+        try:
+            pe_hour = int(cfg_map.get('programma_esaurimento_hour', '7'))
+        except (ValueError, TypeError):
+            pe_hour = 7
+        if current_hour == pe_hour:
+            try:
+                resp = requests.post(f"{base}/api/v1/resources/notifications/enqueue/programma-esaurimento", headers=headers, timeout=30)
+                if resp.status_code == 409:
+                    logger.debug("programma_esaurimento: già inviato per oggi, skip")
+                elif resp.status_code == 200:
+                    data = resp.json()
+                    logger.info(f"programma_esaurimento trigger: run_id={data.get('run_id')} count={data.get('ordini_count')}")
+                else:
+                    logger.warning(f"programma_esaurimento trigger HTTP {resp.status_code}: {resp.text[:200]}")
+            except Exception as e:
+                logger.warning(f"programma_esaurimento trigger error: {e}")
 
     # Intervention Reminders
     if str(cfg_map.get('intervention_reminder_enabled', 'false')).lower() == 'true':
