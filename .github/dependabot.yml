@@ -18,10 +18,6 @@ updates:
     groups:
       minor-patch:
         update-types: [minor, patch]
-    ignore:
-      # La 2.1 apre postgresql:// con psycopg 3: il passaggio va fatto insieme al driver
-      - dependency-name: "sqlalchemy"
-        update-types: ["version-update:semver-minor", "version-update:semver-major"]
   - package-ecosystem: docker
     directory: "/"
     schedule:
