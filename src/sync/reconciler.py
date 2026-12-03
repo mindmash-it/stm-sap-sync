@@ -34,7 +34,7 @@ best_order AS (
         ON o.cod_business_partner = r.cod_business_partner
         AND o.doc_date > r.created_at
     JOIN sap.ordini_acquisto_lines ol
-        ON ol.cod_documento = o.code
+        ON ol.cod_documento = o.id
         AND ol.cod_articolo = r.cod_articolo
     ORDER BY r.cod_articolo, r.cod_business_partner, o.doc_date ASC
 )
