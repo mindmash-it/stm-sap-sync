@@ -1,4 +1,4 @@
-FROM python:3.12-slim-bookworm
+FROM python:3.15-slim-bookworm
 
 # ODBC Driver 18 (SAP) + FreeTDS (DEPOSYTA/MODULA su SQL Server legacy)
 RUN apt-get update && apt-get install -y curl gnupg gcc libpq-dev unixodbc-dev freetds-dev tdsodbc \
