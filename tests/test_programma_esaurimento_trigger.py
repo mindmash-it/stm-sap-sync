@@ -45,5 +45,22 @@ class ProgrammaEsaurimentoTriggerTest(unittest.TestCase):
         self.assertFalse([u for u in urls if u.endswith(SUFFIX)])
 
 
+class OrdiniRitardoTriggerTest(ProgrammaEsaurimentoTriggerTest):
+    RITARDO = '/notifications/enqueue/ordini-ritardo'
+
+    def test_posts_at_configured_hour(self):
+        urls = self._run([('ordini_ritardo_enabled', 'true'),
+                          ('ordini_ritardo_hour', '9')], hour=9)
+        self.assertEqual([u for u in urls if u.endswith(self.RITARDO)], [urls[0]])
+
+    def test_skips_other_hours_and_when_disabled(self):
+        urls = self._run([('ordini_ritardo_enabled', 'true'),
+                          ('ordini_ritardo_hour', '9')], hour=7)
+        self.assertFalse([u for u in urls if u.endswith(self.RITARDO)])
+        urls = self._run([('ordini_ritardo_enabled', 'false'),
+                          ('ordini_ritardo_hour', '9')], hour=9)
+        self.assertFalse([u for u in urls if u.endswith(self.RITARDO)])
+
+
 if __name__ == '__main__':
     unittest.main()

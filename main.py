@@ -246,7 +246,8 @@ def _trigger_scheduled_notifications(logger, now: 'datetime') -> None:
                 "'rfq_digest_enabled','rfq_digest_hour',"
                 "'understock_report_enabled','understock_report_hour',"
                 "'intervention_reminder_enabled','intervention_reminder_hour',"
-                "'programma_esaurimento_enabled','programma_esaurimento_hour')"
+                "'programma_esaurimento_enabled','programma_esaurimento_hour',"
+                "'ordini_ritardo_enabled','ordini_ritardo_hour')"
             )).fetchall()
         engine.dispose()
         cfg_map = {r[0]: r[1] for r in rows}
@@ -312,6 +313,25 @@ def _trigger_scheduled_notifications(logger, now: 'datetime') -> None:
                     logger.warning(f"programma_esaurimento trigger HTTP {resp.status_code}: {resp.text[:200]}")
             except Exception as e:
                 logger.warning(f"programma_esaurimento trigger error: {e}")
+
+    # Righe d'ordine in ritardo
+    if str(cfg_map.get('ordini_ritardo_enabled', 'false')).lower() == 'true':
+        try:
+            or_hour = int(cfg_map.get('ordini_ritardo_hour', '7'))
+        except (ValueError, TypeError):
+            or_hour = 7
+        if current_hour == or_hour:
+            try:
+                resp = requests.post(f"{base}/api/v1/resources/notifications/enqueue/ordini-ritardo", headers=headers, timeout=30)
+                if resp.status_code == 409:
+                    logger.debug("ordini_ritardo: già inviato per oggi, skip")
+                elif resp.status_code == 200:
+                    data = resp.json()
+                    logger.info(f"ordini_ritardo trigger: run_id={data.get('run_id')} count={data.get('righe_count')}")
+                else:
+                    logger.warning(f"ordini_ritardo trigger HTTP {resp.status_code}: {resp.text[:200]}")
+            except Exception as e:
+                logger.warning(f"ordini_ritardo trigger error: {e}")
 
     # Intervention Reminders
     if str(cfg_map.get('intervention_reminder_enabled', 'false')).lower() == 'true':
