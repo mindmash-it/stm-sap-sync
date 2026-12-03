@@ -1,0 +1,11 @@
+sqlalchemy
+psycopg2-binary
+python-dotenv
+alembic
+pyodbc
+flask
+flask-cors
+cryptography
+requests
+flasgger>=0.9.7
+tzdata  # zoneinfo su Windows (sviluppo locale) non ha il database IANA di sistema
