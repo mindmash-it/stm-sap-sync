@@ -2,6 +2,10 @@
 # sola PR per ecosistema, le major in PR separate. Le correzioni di sicurezza
 # (Dependabot security updates, da attivare nelle impostazioni del repo)
 # arrivano subito, senza aspettare il lunedì.
+# Python, Node e Postgres cambiano versione solo per scelta esplicita:
+# Dependabot legge 3.12 -> 3.15 come "minor", ma per Python non lo è, e
+# Postgres 19 non apre i dati del 18 senza migrazione. Resta il refresh
+# dell'immagine allo stesso tag a ogni build.
 version: 2
 updates:
   - package-ecosystem: pip
@@ -24,6 +28,9 @@ updates:
     groups:
       minor-patch:
         update-types: [minor, patch]
+    ignore:
+      - dependency-name: "python"
+        update-types: ["version-update:semver-minor", "version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
