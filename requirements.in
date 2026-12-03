@@ -1,4 +1,4 @@
-sqlalchemy
+sqlalchemy<2.1  # la 2.1 apre postgresql:// con psycopg 3; qui si usa psycopg2
 psycopg2-binary
 python-dotenv
 alembic
